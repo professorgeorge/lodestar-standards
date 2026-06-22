@@ -20,7 +20,7 @@ jobs:
       - name: Build the Word edition
         run: |
           cd tools/build-docx
-          ./build.sh "Lodestar-Standards-${GITHUB_REF_NAME:-dev}.docx"
+          bash build.sh "Lodestar-Standards-${GITHUB_REF_NAME:-dev}.docx"
 
       - name: Upload as a build artifact
         uses: actions/upload-artifact@v4
