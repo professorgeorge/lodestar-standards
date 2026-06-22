@@ -1,0 +1,20 @@
+# Document order for the generated Word edition.
+# Lines starting with # are ignored. Paths are relative to the repository root.
+standards/00-preamble.md
+standards/01-first-principles.md
+standards/02-the-lodestar-test.md
+standards/03-durable-capability.md
+standards/04-integrity-by-design.md
+standards/05-partnership-with-ai.md
+standards/06-human-core.md
+standards/07-personalization.md
+standards/08-governance.md
+standards/09-living-practice.md
+standards/10-outcome-measures.md
+standards/11-engagement-process.md
+standards/12-the-opportunity.md
+handbook/reviewers-handbook.md
+instruments/self-assessment.md
+examples/worked-example-rivergate.md
+briefs/executive-brief.md
+standards/13-sources.md

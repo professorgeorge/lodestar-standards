@@ -1,0 +1,12 @@
+# Generated Word edition (build artifacts), but keep the style template reference.docx
+tools/build-docx/Lodestar-Standards*.docx
+tools/build-docx/_build/
+tools/build-docx/*.pdf
+*.pdf
+
+# OS and editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

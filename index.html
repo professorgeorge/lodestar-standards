@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<!--
+  The Lodestar Standards — landing page for GitHub Pages.
+  ONE THING TO EDIT: replace USERNAME below (and in the links) with your GitHub username.
+  The site will publish at  https://professorgeorge.github.io/lodestar-standards/
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lodestar Standards for Digital Learning Quality</title>
+<meta name="description" content="A community-maintained, openly versioned framework for defining, seeing, and improving the quality of digital education in the age of capable AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14233B; --ink-2:#1d3050; --paper:#ECEFF2; --surface:#ffffff;
+    --brass:#B08542; --brass-deep:#8A6630; --slate:#56657E; --line:#D5DBE3;
+    --star:#D8B26A;
+    --serif:"Spectral", Georgia, "Times New Roman", serif;
+    --display:"Fraunces", "Spectral", Georgia, serif;
+    --sans:ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --wrap:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--serif); font-size:1.06rem; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brass-deep)}
+  .wrap{max-width:var(--wrap); margin:0 auto; padding:0 24px}
+  .eyebrow{
+    font-family:var(--sans); text-transform:uppercase; letter-spacing:.18em;
+    font-size:.72rem; font-weight:600; color:var(--brass);
+  }
+  h1,h2,h3{font-family:var(--display); font-weight:600; line-height:1.1; margin:0}
+  p{margin:0 0 1rem}
+
+  /* ---- top bar ---- */
+  header.bar{
+    position:sticky; top:0; z-index:20; background:rgba(20,35,59,.92);
+    backdrop-filter:blur(8px); border-bottom:1px solid rgba(216,178,106,.22);
+  }
+  .bar .wrap{display:flex; align-items:center; justify-content:space-between; height:58px}
+  .mark{display:flex; align-items:center; gap:10px; color:var(--paper); text-decoration:none}
+  .mark .star{width:18px;height:18px}
+  .mark b{font-family:var(--display); font-weight:600; font-size:1.02rem; letter-spacing:.01em}
+  nav.links{display:flex; gap:22px; font-family:var(--sans); font-size:.84rem}
+  nav.links a{color:#C7D0DE; text-decoration:none}
+  nav.links a:hover{color:var(--star)}
+  @media(max-width:720px){ nav.links{display:none} }
+
+  /* ---- hero ---- */
+  .hero{position:relative; background:var(--ink); color:var(--paper); overflow:hidden}
+  .hero .field{position:absolute; inset:0; opacity:.6;
+    background-image:
+      radial-gradient(1.4px 1.4px at 14% 32%, #fff7, transparent),
+      radial-gradient(1.2px 1.2px at 78% 18%, #fff6, transparent),
+      radial-gradient(1.6px 1.6px at 62% 64%, #fff5, transparent),
+      radial-gradient(1px 1px at 36% 78%, #fff5, transparent),
+      radial-gradient(1.3px 1.3px at 90% 52%, #fff5, transparent),
+      radial-gradient(1px 1px at 26% 12%, #fff4, transparent);
+  }
+  .hero .glow{position:absolute; top:-160px; right:-120px; width:480px; height:480px;
+    background:radial-gradient(circle, rgba(216,178,106,.20), transparent 62%); filter:blur(6px)}
+  .hero .wrap{position:relative; padding:88px 24px 84px}
+  .lodestar{width:46px;height:46px;margin-bottom:22px;filter:drop-shadow(0 0 10px rgba(216,178,106,.5))}
+  .hero h1{font-size:clamp(2.7rem,6.4vw,4.7rem); font-weight:900; letter-spacing:-.012em}
+  .hero .sub{font-family:var(--display); font-style:italic; font-weight:400;
+    font-size:clamp(1.25rem,2.5vw,1.7rem); color:#D9E0EA; margin-top:6px}
+  .thesis{margin:30px 0 0; max-width:30ch; font-family:var(--display);
+    font-size:clamp(1.3rem,2.6vw,1.85rem); line-height:1.32; color:var(--star)}
+  .lede{margin-top:20px; max-width:56ch; color:#CBD4E1; font-size:1.08rem}
+  .cta{display:flex; flex-wrap:wrap; gap:14px; margin-top:30px}
+  .btn{font-family:var(--sans); font-weight:600; font-size:.92rem; letter-spacing:.01em;
+    text-decoration:none; padding:13px 22px; border-radius:2px; display:inline-block; transition:.15s}
+  .btn-gold{background:var(--brass); color:#1a1206}
+  .btn-gold:hover{background:var(--star)}
+  .btn-ghost{border:1px solid rgba(216,178,106,.5); color:var(--star)}
+  .btn-ghost:hover{background:rgba(216,178,106,.12)}
+  .pill{display:inline-block; margin-top:26px; font-family:var(--sans); font-size:.74rem;
+    letter-spacing:.06em; color:#B9C3D2; border:1px solid rgba(255,255,255,.18);
+    padding:5px 12px; border-radius:999px}
+
+  /* ---- generic section ---- */
+  section{padding:72px 0}
+  .kicker-row{display:flex; align-items:center; gap:14px; margin-bottom:18px}
+  .kicker-row .rule{height:1px; flex:1; background:var(--line)}
+  h2{font-size:clamp(1.7rem,3.2vw,2.35rem)}
+  .measure-note{color:var(--slate)}
+  .lead-p{font-size:1.14rem; max-width:62ch}
+
+  /* ---- the test (navy band) ---- */
+  .test{background:var(--ink); color:var(--paper); text-align:center; padding:84px 0}
+  .test .star{width:26px;height:26px;margin:0 auto 22px;display:block}
+  .test .q{font-family:var(--display); font-weight:600; font-size:clamp(1.7rem,4vw,3rem);
+    line-height:1.18; max-width:18ch; margin:0 auto; letter-spacing:-.01em}
+  .test p.body{max-width:60ch; margin:26px auto 0; color:#CBD4E1; font-size:1.08rem}
+  .test .label{font-family:var(--sans); text-transform:uppercase; letter-spacing:.2em;
+    font-size:.72rem; color:var(--star); margin-bottom:6px}
+
+  /* ---- standards grid ---- */
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(252px,1fr)); gap:1px;
+    background:var(--line); border:1px solid var(--line); margin-top:34px}
+  .card{background:var(--surface); padding:26px 24px 28px; position:relative}
+  .card .num{font-family:var(--sans); font-weight:600; font-size:.8rem; letter-spacing:.12em;
+    color:var(--brass)}
+  .card h3{font-size:1.24rem; margin:10px 0 8px}
+  .card .principle{font-style:italic; color:var(--ink); margin:0 0 10px}
+  .card .why{font-size:.98rem; color:var(--slate); margin:0}
+  .card::before{content:""; position:absolute; left:0; top:0; height:3px; width:0;
+    background:var(--brass); transition:width .25s ease}
+  .card:hover::before{width:100%}
+
+  /* ---- measures ---- */
+  .measures{display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin-top:30px}
+  @media(max-width:680px){ .measures{grid-template-columns:1fr} }
+  .measures .m{display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:baseline;
+    padding:15px 0; border-bottom:1px solid var(--line)}
+  .measures .m .dot{width:7px;height:7px;background:var(--brass);border-radius:50%;
+    transform:translateY(7px)}
+  .measures .m b{font-family:var(--display); font-weight:600; font-size:1.04rem}
+  .measures .m span{color:var(--slate); display:block; font-size:.96rem}
+
+  /* ---- process + continuum ---- */
+  .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:22px; margin-top:30px}
+  .step .n{font-family:var(--sans); font-weight:600; color:var(--brass); font-size:.82rem; letter-spacing:.12em}
+  .step h3{font-size:1.1rem; margin:6px 0 4px}
+  .step p{font-size:.97rem; color:var(--slate); margin:0}
+  .track{display:flex; align-items:center; gap:0; margin:42px 0 0; flex-wrap:wrap}
+  .track .stop{display:flex; align-items:center; gap:12px}
+  .track .ring{width:14px;height:14px;border-radius:50%;border:2px solid var(--brass);
+    background:var(--paper)}
+  .track .stop b{font-family:var(--display); font-weight:600; font-size:1.06rem}
+  .track .seg{height:2px; width:46px; background:var(--line); margin:0 14px}
+  @media(max-width:680px){ .track .seg{width:24px;margin:0 8px} }
+
+  /* ---- opportunity ---- */
+  .opp{background:#E4E9EF}
+  .opp .lead-p{font-size:1.16rem}
+
+  /* ---- use it ---- */
+  .doors{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:30px}
+  .door{display:block; text-decoration:none; color:var(--ink); background:var(--surface);
+    border:1px solid var(--line); padding:22px; transition:.15s}
+  .door:hover{border-color:var(--brass); transform:translateY(-2px)}
+  .door .t{font-family:var(--display); font-weight:600; font-size:1.1rem; margin-bottom:5px}
+  .door .d{font-family:var(--sans); font-size:.86rem; color:var(--slate)}
+
+  /* ---- footer ---- */
+  footer{background:var(--ink); color:#AEB9C9; padding:54px 0 60px; font-size:.92rem}
+  footer .wrap{display:grid; grid-template-columns:1.4fr 1fr; gap:30px}
+  @media(max-width:680px){ footer .wrap{grid-template-columns:1fr} }
+  footer .mark b{color:var(--paper)}
+  footer a{color:var(--star); text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  footer h4{font-family:var(--sans); text-transform:uppercase; letter-spacing:.14em;
+    font-size:.72rem; color:#7E8BA0; margin:0 0 12px}
+  footer ul{list-style:none; margin:0; padding:0; line-height:2}
+
+  :focus-visible{outline:2px solid var(--star); outline-offset:3px}
+  /* Reveal is progressive enhancement: hidden only when JS is active. */
+  html.js [data-reveal]{opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease}
+  html.js [data-reveal].in{opacity:1; transform:none}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    html.js [data-reveal]{opacity:1; transform:none; transition:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- decorative star, reused -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star8" viewBox="0 0 100 100">
+    <path fill="currentColor" d="M50 2 L58 42 L98 50 L58 58 L50 98 L42 58 L2 50 L42 42 Z"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top"><svg class="star" style="color:var(--star)"><use href="#star8"/></svg><b>Lodestar Standards</b></a>
+    <nav class="links">
+      <a href="#test">The Test</a>
+      <a href="#standards">Standards</a>
+      <a href="#measures">Measures</a>
+      <a href="#engage">How it works</a>
+      <a href="#use">Adopt</a>
+      <a href="https://github.com/professorgeorge/lodestar-standards">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" style="padding:0">
+    <div class="field" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <svg class="lodestar" style="color:var(--star)" aria-hidden="true"><use href="#star8"/></svg>
+      <p class="eyebrow">A framework for the age of intelligent machines</p>
+      <h1>The Lodestar Standards</h1>
+      <div class="sub">for Digital Learning Quality</div>
+      <p class="thesis">The technology will keep changing. What we steer by should not.</p>
+      <p class="lede">A community-maintained, openly versioned way to define, see, and improve the quality of digital education now that capable AI sits inside every course.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://github.com/professorgeorge/lodestar-standards/tree/main/standards">Read the standards</a>
+        <a class="btn btn-ghost" href="https://github.com/professorgeorge/lodestar-standards/releases">Download the Word edition</a>
+      </div>
+      <div class="pill">Founding Edition &middot; v1.0.0 &middot; 2026</div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="kicker-row"><span class="eyebrow">Why the old map fails</span><span class="rule"></span></div>
+      <p class="lead-p">For twenty years, quality was something you could inspect before a single student arrived: a fixed course, checked against a rubric. Capable AI dissolved that. The path through a course now bends to each learner, and a polished assignment no longer tells you who did the thinking. The instinct behind course review was right. What aged is the map, not the mission.</p>
+    </div>
+  </section>
+
+  <section id="test" class="test">
+    <div class="wrap">
+      <svg class="star" style="color:var(--star)" aria-hidden="true"><use href="#star8"/></svg>
+      <div class="label">The Lodestar Test</div>
+      <h2 class="q">What can the learner still do when the tools are taken away?</h2>
+      <p class="body">For any outcome a course claims, the part that survives once the tools are removed is the real learning. The part that vanishes belonged to the tool. Measure for what the learner owns, and the surveillance arms race loses its grip. Design becomes the way forward.</p>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="wrap">
+      <div class="kicker-row"><span class="eyebrow">Seven standards</span><span class="rule"></span></div>
+      <h2>What quality asks of a program now</h2>
+      <p class="lead-p measure-note">Each carries one principle and a short reason it matters. Every one maps to a concern the old rubric already held, extended for a world with intelligent tools in the room.</p>
+      <div class="grid">
+        <article class="card" data-reveal><div class="num">01</div><h3>Durable Capability</h3><p class="principle">The course produces ability the learner keeps.</p><p class="why">Outcomes are written as things a learner can do unaided, and the design builds for retention and transfer.</p></article>
+        <article class="card" data-reveal><div class="num">02</div><h3>Integrity by Design</h3><p class="principle">Demonstrating learning requires the learner's own thinking.</p><p class="why">Integrity moves into the task itself, so the only way through is real cognition, not after-the-fact policing.</p></article>
+        <article class="card" data-reveal><div class="num">03</div><h3>Partnership with AI</h3><p class="principle">Use the tools, and judge when not to.</p><p class="why">Teach appropriate reliance, including when to set the tool down, and assess that judgment directly.</p></article>
+        <article class="card" data-reveal><div class="num">04</div><h3>The Human Core</h3><p class="principle">Human attention goes where only a human will do.</p><p class="why">Mentorship, belonging, and formation are the scarce premium once feedback and tutoring are cheap.</p></article>
+        <article class="card" data-reveal><div class="num">05</div><h3>Personalization</h3><p class="principle">Adaptation serves mastery, not engagement metrics.</p><p class="why">Keep the adaptive logic legible and aimed at durable learning, and check that it closes gaps rather than widening them.</p></article>
+        <article class="card" data-reveal><div class="num">06</div><h3>Governance</h3><p class="principle">Learners can see how the machine touches them, and can say no.</p><p class="why">No AI is the sole basis for a consequential decision; bias is audited, data is handled with dignity, opt-out carries no penalty.</p></article>
+        <article class="card" data-reveal><div class="num">07</div><h3>Living Practice</h3><p class="principle">Reviewed continuously, improved openly.</p><p class="why">Continuous evidence replaces the one-time badge, and findings are shared as a commons rather than a secret.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="measures" style="background:#E4E9EF">
+    <div class="wrap">
+      <div class="kicker-row"><span class="eyebrow">Outcome measures for the AI era</span><span class="rule"></span></div>
+      <h2>Measure the learner, not the artifact</h2>
+      <p class="lead-p measure-note">Completion rates and satisfaction scores can rise while real learning falls. These are harder to game.</p>
+      <div class="measures">
+        <div class="m"><span class="dot"></span><div><b>Unaided capability</b><span>Performance with the tools removed. The anchor metric.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Capability durability</b><span>Performance weeks or months later, not just at the moment of instruction.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Transfer distance</b><span>Performance on problems unlike the ones practiced.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Reliance calibration</b><span>Judging when to use AI and when to withhold it.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Override quality</b><span>Catching and correcting wrong machine output.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Belonging and being known</b><span>Learners feel part of a community and known by a human.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Equity of outcomes</b><span>Gaps in every measure, tracked across groups and closed.</span></div></div>
+        <div class="m"><span class="dot"></span><div><b>Integrity-by-design coverage</b><span>The share of high-stakes evidence the program can vouch for.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="engage">
+    <div class="wrap">
+      <div class="kicker-row"><span class="eyebrow">How a program engages</span><span class="rule"></span></div>
+      <h2>A practice, not a plaque</h2>
+      <p class="lead-p measure-note">The single inspection gives way to an ongoing practice that improves the program rather than merely judging it.</p>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h3>Honest self-portrait</h3><p>A reasoned account against each standard, in the program's own words.</p></div>
+        <div class="step"><div class="n">02</div><h3>Living evidence portfolio</h3><p>The portfolio, not the syllabus, becomes the object of review.</p></div>
+        <div class="step"><div class="n">03</div><h3>Critical friends</h3><p>Peers from comparable programs, in dialogue. The colleague replaces the gatekeeper.</p></div>
+        <div class="step"><div class="n">04</div><h3>A maturity continuum</h3><p>A direction, not a verdict. An honest Emerging beats a flattering certificate.</p></div>
+        <div class="step"><div class="n">05</div><h3>A public commitment</h3><p>The program publishes where it stands and where it is heading.</p></div>
+        <div class="step"><div class="n">06</div><h3>Versioned standards</h3><p>Measured against the living standard, revised in the open, never a frozen one.</p></div>
+      </div>
+      <div class="track" aria-label="Maturity continuum from Emerging to Leading">
+        <div class="stop"><span class="ring"></span><b>Emerging</b></div><span class="seg"></span>
+        <div class="stop"><span class="ring"></span><b>Practicing</b></div><span class="seg"></span>
+        <div class="stop"><span class="ring"></span><b>Exemplary</b></div><span class="seg"></span>
+        <div class="stop"><span class="ring" style="background:var(--brass)"></span><b>Leading</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="opp">
+    <div class="wrap">
+      <div class="kicker-row"><span class="eyebrow">The opportunity</span><span class="rule"></span></div>
+      <p class="lead-p">Sustained, one-to-one instructional support was always the most powerful thing education could give, and the most rationed. For the first time it can reach every learner. The tools that broke the old metrics also make the better ones reachable, so we can finally point quality at what we always said counted: durable capability, judgment, belonging, and equity. This matters most for the institutions the old model served least well, where strong mentorship and well-governed AI can now deliver what once took a wealthy university.</p>
+    </div>
+  </section>
+
+  <section id="use">
+    <div class="wrap">
+      <div class="kicker-row"><span class="eyebrow">Use it, adopt it, improve it</span><span class="rule"></span></div>
+      <h2>Open to read, free to adopt, yours to change</h2>
+      <div class="doors">
+        <a class="door" href="https://github.com/professorgeorge/lodestar-standards/tree/main/standards"><div class="t">Read the standards</div><div class="d">The full framework, one file per part.</div></a>
+        <a class="door" href="https://github.com/USERNAME/lodestar-standards/blob/main/instruments/self-assessment.md"><div class="t">Self-assessment instrument</div><div class="d">Locate your program in an afternoon.</div></a>
+        <a class="door" href="https://github.com/USERNAME/lodestar-standards/blob/main/handbook/reviewers-handbook.md"><div class="t">Reviewer's handbook</div><div class="d">How a peer review actually runs.</div></a>
+        <a class="door" href="https://github.com/USERNAME/lodestar-standards/releases"><div class="t">Download the Word edition</div><div class="d">A formatted copy to circulate or print.</div></a>
+        <a class="door" href="https://github.com/USERNAME/lodestar-standards/blob/main/CONTRIBUTING.md"><div class="t">Propose a change</div><div class="d">Open an issue or a pull request.</div></a>
+        <a class="door" href="https://github.com/USERNAME/lodestar-standards/blob/main/CITATION.cff"><div class="t">Cite the framework</div><div class="d">Citation metadata, ready to use.</div></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="mark" href="#top" style="margin-bottom:14px"><svg class="star" style="width:18px;height:18px;color:var(--star)"><use href="#star8"/></svg><b>The Lodestar Standards</b></a>
+      <p>A framework for digital learning quality in the age of intelligent machines. Convened and authored by Dr. Babu George, and maintained by the Lodestar Collaborative.</p>
+      <p style="color:#7E8BA0; font-size:.84rem">Content under CC BY 4.0. Tooling under MIT. Founding Edition, v1.0.0, 2026.</p>
+    </div>
+    <div>
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="https://github.com/USERNAME/lodestar-standards">Repository</a></li>
+        <li><a href="https://github.com/USERNAME/lodestar-standards/blob/main/GOVERNANCE.md">Governance</a></li>
+        <li><a href="https://github.com/USERNAME/lodestar-standards/blob/main/VERSIONING.md">Versioning</a></li>
+        <li><a href="https://github.com/USERNAME/lodestar-standards/blob/main/CHANGELOG.md">Changelog</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mark JS active so the reveal styles apply (content stays visible without JS).
+  document.documentElement.classList.add('js');
+  document.addEventListener('DOMContentLoaded', function(){
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var els = document.querySelectorAll('[data-reveal]');
+    if (!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+    }, {threshold:.14});
+    els.forEach(function(e){ io.observe(e); });
+  });
+</script>
+</body>
+</html>

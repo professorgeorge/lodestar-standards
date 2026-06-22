@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or discussion
+    url: https://example.org/lodestar-standards/discussions
+    about: For open questions that are not yet a concrete proposal.

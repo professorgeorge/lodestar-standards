@@ -1,0 +1,35 @@
+name: Build Word edition
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc
+
+      - name: Build the Word edition
+        run: |
+          cd tools/build-docx
+          ./build.sh "Lodestar-Standards-${GITHUB_REF_NAME:-dev}.docx"
+
+      - name: Upload as a build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lodestar-word-edition
+          path: tools/build-docx/*.docx
+
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: tools/build-docx/*.docx
