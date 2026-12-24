@@ -1,67 +1,30 @@
 ---
 id: reviewers-handbook
 type: handbook
-title: The Reviewer's Handbook
-version: 1.0.0
-last_updated: 2026-06-22
+title: "The reviewer's handbook"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
-# The Reviewer's Handbook
+# The reviewer's handbook
 
-This companion turns the engagement process into practice. It is written for the peer who agrees to review another program, and the whole method rests on a single shift in posture: the reviewer is a critical friend, not an inspector.
+## Who does what
 
-## What a reviewer is, and is not
+**The institution** appoints an independent chair and a separate appeal officer. Its academic lead owns teaching, learner remedies and the action plan. The local data steward controls access and deletion. A learner partner helps design the tasks and tests the access and challenge routes. Offer compensation and a confidential way to raise concerns.
 
-A Lodestar reviewer is a colleague from a comparable program who reads carefully, asks hard questions, and leaves the program seeing itself more clearly than before. There is no badge to grant or withhold, no rank to assign. The reviewer carries two obligations at once: to help the program move, and to carry something useful back to their own. A review that teaches only one side has half failed.
+**Two peers** bring disciplinary expertise and assessment expertise between them. At least one comes from another institution. Neither has taught, supervised or advised the program under review. Disclose financial, vendor, personal and institutional interests before access. The chair records exclusions and replacements. Apply the same independence test to the chair and appeal officer. No reviewer may benefit from a favorable outcome.
 
-How a reviewer works:
+## Before seeing results
 
-- Read evidence, not impressions, and say so plainly when the two diverge.
-- Name growth edges directly, and name strengths with the same directness.
-- Resist the gatekeeper reflex, the old habit of treating fault-finding as proof of rigor.
+Review the signed scope and thresholds. Use one clear success, one borderline example and one failure outside the review sample for calibration. Score independently, compare reasons and revise ambiguous wording before freezing the rubric. Replace an unresolved conflict or obtain additional expertise. Keep the calibration record.
 
-## Before the conversation
+## Select the evidence
 
-The reviewer reads two things the program prepares in advance: its honest self-portrait against the seven dimensions, and its living evidence portfolio. The work beforehand is to find the gaps between what the program claims and what its evidence actually shows, and to mark the places worth a real conversation. Arrive with questions, not a verdict.
+Use aggregate counts for the entire eligible cohort. Peers choose the work to inspect from a dated, coded roster, including nonparticipants. For cohorts of up to 12, inspect every record. For larger cohorts, draw at least 12 at random across the declared modes and routes, with at least one from each. Save the sampling method, selection list and date locally. Expand if necessary.
 
-Pull these and look closely:
+Add every critical incident and examples near the cut point, withdrawals and alternative routes if absent. Inspect the reason for a missing observation where authorized. Keep these targeted additions separate from the random draw. This is a check on evidence quality. It cannot establish a population rate.
 
-- A sample of the program's highest-stakes evidence of unaided capability.
-- One full adaptive path through a unit, if the program personalizes.
-- The most recent bias audit, and the changes it produced.
-- One example of a change the program made because its own evidence demanded it.
+## During the conversation
 
-## The conversation
-
-The review is a dialogue, held over a few sessions rather than a single inspection. Work through the seven dimensions one at a time. For each, the task is to move past the claim to the evidence, and past the evidence to the real question of whether the learner owns the capability. The Lodestar Test is the lens for every dimension, not only the first. The questions below get a conversation to that point quickly.
-
-| Dimension | The question that gets to ownership |
-|-----------|-------------------------------------|
-| 1. Durable Capability | Show me what a typical learner can do with the tools switched off, and how you know it lasts past the unit. |
-| 2. Integrity by Design | Where does your highest-stakes evidence come from, and how exactly do you vouch for it? |
-| 3. Productive Partnership with AI | Show me where you teach a learner to put the tool down, and how you assess that judgment. |
-| 4. The Irreplaceable Human Core | Who knows this learner as a person? Show me the evidence, not the intention. |
-| 5. Personalization | Explain your adaptive logic in plain language. What is it optimizing for, and how do you know it is not widening gaps? |
-| 6. Governance | Name the human accountable for a consequential decision, and show me your last bias audit and what changed because of it. |
-| 7. Quality as a Living Practice | Show me one thing you changed last term because the evidence told you to. |
-
-## Placing the program on the continuum
-
-After the conversation, reviewer and program locate the program on the four-stage continuum for each dimension: Emerging, Practicing, Exemplary, Leading. Two rules keep this honest. A stage claim rests on evidence the reviewer has actually seen, and an accurate Emerging is worth more than a flattering Exemplary. A program will sit at different stages across the seven, and that spread is the most useful thing the review produces, because it shows exactly where the next effort belongs.
-
-## What the reviewer leaves behind
-
-The output is a reflective letter, not a score sheet. For each dimension it records what the reviewer saw, where the program sits and why, what would move it one stage forward, and what the reviewer learned worth taking home. The letter is candid and forward-looking, and it belongs to the program, which decides what to publish as part of its public commitment.
-
-## Conduct
-
-A reviewer's standing commitments:
-
-- Hold what you see in confidence; the program decides what becomes public.
-- When impression and evidence conflict, trust the evidence.
-- Disclose any conflict of interest before agreeing to review.
-- Stay humble. You are a colleague mid-stride in the same hard work, not a final authority.
-
-## Cadence
-
-A living portfolio reviewed in a light annual conversation beats a heavy inspection every few years. The aim is steady movement, visible to learners and peers, rather than a date stamped on a certificate.
+Ask a faculty member to rescore one response. Ask a learner privately how to refuse the tool and reach a person. Trace a disputed or simulated decision to its resolution. If the records conflict, expand the sample in the affected group. Request the full set where the pattern could change the finding. Record any unresolved limit.

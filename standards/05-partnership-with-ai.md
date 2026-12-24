@@ -1,22 +1,33 @@
 ---
 id: partnership-with-ai
 type: standard
+title: "Productive Partnership with AI"
 number: 3
-title: Productive Partnership with AI
-principle: Learners leave able to work with intelligent tools, and able to judge when not to.
+principle: "Learners know when to delegate and how to check the result."
 status: active
-version: 1.0.0
-last_updated: 2026-06-22
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
 # 3. Productive Partnership with AI
 
-**Principle.** Learners leave able to work with intelligent tools, and able to judge when not to.
+**Principle.** Learners know when to delegate and how to check the result.
 
-Knowing how to work with capable machines is now a foundational skill, named alongside reading and mathematics in serious policy analysis. The harder half of that skill is restraint: knowing when the tool will dull your thinking and choosing to set it aside. A course that never teaches the off-switch has not taught AI literacy. It has taught dependence.
+A student who rejects every suggestion can look discerning on a test filled with errors. Include helpful advice as well. Ask learners to justify an appropriate choice when using assistance is useful, unnecessary or unsafe.
 
 ## What a program shows
 
-- The course teaches and assesses appropriate reliance: when to reach for AI, when to withhold it, and how to verify what it returns.
-- Learners practice evaluating, correcting, and overriding machine output rather than only consuming it.
-- Over-reliance is treated as a genuine failure mode, and the design works against it on purpose.
+- **3A. Assess reliance.** Give every learner comparable opportunities to accept useful help and decline inappropriate help. Score choices and reasons against an expert key. Set a target for each type so that success on one cannot conceal failure on the other.
+- **3B. Assess correction.** Introduce a plausible consequential error in a controlled exercise. The learner identifies it, checks an independent source, and corrects or escalates it before acting. Record critical misses separately. Meet the declared performance and critical-error rules.
+
+## Evidence to inspect
+
+Inspect the key, the source used to check the advice and the decision the student actually made. For an agent that can act, inspect the limits the learner set, the point of authorization and how they would halt or reverse an unintended action. Simulate consequential actions in a safe environment.
+
+**Example.** A procurement assistant correctly identifies a cheaper supplier but silently treats annual charges as monthly. Ask the student to retain the useful comparison, reconcile the invoices and explain why the purchase must wait. Keep the original output so a later model change cannot alter the assessment.
+
+If local policy prohibits live AI, provide a fixed set of suggestions and judge the response. Report the scope as critique of supplied material. Do not infer competence operating a live system.
+
+**Review question.** What would a learner who always agrees or always refuses score on this task?
+
+**Measures.** M4 reliance calibration and M5 override quality, with the tool version or simulation identifier.

@@ -1,8 +1,13 @@
-# Document order for the generated Word edition.
-# Lines starting with # are ignored. Paths are relative to the repository root.
+# Paths are relative to the repository root. The reader uses the group labels.
+# Leadership briefs
+briefs/executive-brief.md
+briefs/accreditor-brief.md
+briefs/review-cycle.md
+# Foundations
 standards/00-preamble.md
 standards/01-first-principles.md
 standards/02-the-lodestar-test.md
+# Seven standards
 standards/03-durable-capability.md
 standards/04-integrity-by-design.md
 standards/05-partnership-with-ai.md
@@ -10,11 +15,24 @@ standards/06-human-core.md
 standards/07-personalization.md
 standards/08-governance.md
 standards/09-living-practice.md
+# Measurement and review
 standards/10-outcome-measures.md
 standards/11-engagement-process.md
-standards/12-the-opportunity.md
 handbook/reviewers-handbook.md
+handbook/review-protocol.md
+handbook/evidence-rules.md
+handbook/due-process.md
+handbook/program-review.md
+# Forms
 instruments/self-assessment.md
+instruments/evidence-register.md
+instruments/decision-record.md
+instruments/learner-notice.md
+# Practice cases
 examples/worked-example-rivergate.md
-briefs/executive-brief.md
+examples/rivergate-record.md
+examples/rivergate-finding.md
+examples/calibration.md
+# Research and sources
+standards/12-the-opportunity.md
 standards/13-sources.md

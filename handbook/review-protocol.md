@@ -1,0 +1,31 @@
+---
+id: review-protocol
+type: handbook
+title: "How peers reach a finding"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
+---
+
+# How peers reach a finding
+
+## Rate the evidence first
+
+Each peer records **Met**, **Not met** or **Unknown** for every criterion from 1A to 7B. Cite the record, reason and strongest contrary evidence. Met requires all elements. Not met requires verified evidence of a shortfall. Use Unknown when the record cannot decide. There are no skipped criteria. Use the common-path and simulation alternatives where appropriate.
+
+Before relying on learner scores, have two assessors score the same sample independently. Report exact agreement on the agreed categories as matches over double-scored cases, with critical disagreements separately. If below the local floor, recalibrate, rescore affected work and check agreement on fresh cases. Retain the original result. With no valid recheck, mark 2B and dependent results Unknown.
+
+## Apply these rules in order
+
+| First condition that applies | Finding and consequence |
+|---|---|
+| Credible serious risk to a learner, unresolved or still under investigation | **Protective hold.** Pause use of the claim and the affected process. Notify the responsible officer immediately. Provide a safe alternative. |
+| At least one verified Not met | **Improvement required.** Name the shortfall, the missing evidence, a remedy and a retest date. Withhold the claim. |
+| Any Unknown or material unresolved dispute | **Insufficient evidence.** Request specific evidence and set a return date. Withhold the claim. |
+| All 14 criteria Met, with no hold or open dispute | **Supported.** State only the scoped claim, conditions, limitations and expiry. |
+
+A credible report of automated discipline, denial of an accommodation, unauthorized exposure of records or unsafe delegation can trigger a hold. Safeguards take priority over ordinary review timelines. The chair verifies containment, learner remedies and an independent retest before lifting a hold. Then apply the rules again.
+
+## Resolve disagreement
+
+Keep both initial ratings. Compare the cited evidence before discussing stages. A fresh independent reader examines contested criteria and gives written reasons. The chair records the resolution or assigns Unknown. Record dissent and the number of initial exact agreements out of 14. No averaging, majority shortcut or automated finding is permitted.

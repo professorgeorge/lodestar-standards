@@ -1,21 +1,28 @@
 ---
 id: first-principles
 type: part
-title: First Principles
-version: 1.0.0
-last_updated: 2026-06-22
+title: "First principles"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
-# First Principles
+# First principles
 
-Five commitments hold the framework together. Anyone formed in the older tradition should recognize their own values in these, carried forward and raised to meet the moment.
+## Five commitments
 
-1. **Quality is defined by what the learner becomes, not by what the course contains.** The object of judgment shifts from the shell to the person who walks out of it.
+1. **Start with the learner.** Write the promise in terms a student, an employer and a faculty member can test. Specify what the graduate must decide, the conditions of work and the consequences of error.
+2. **Make the evidence contestable.** Decide what would change your mind before seeing results. Keep weak work, conflicting evidence and missing observations in the record.
+3. **Keep responsibility with people.** A named person must understand the evidence, have authority to disagree with a system and explain the decision. Learners can seek a fresh human review.
+4. **Protect access.** Preserve assistive technology and accommodations. Give learners a way to demonstrate the same capability without buying a tool or surrendering personal information to a vendor.
+5. **Revisit the promise.** A new model can automate the step that once revealed a student's thinking. Check the task again when the tool, task, population or delivery changes. Show what you learned and what you changed.
 
-2. **Evidence over assumption.** The old discipline of making quality visible survives intact. The bar on what counts as evidence rises, because a finished-looking artifact no longer proves a learner did the thinking.
+## What counts as evidence?
 
-3. **A human stays responsible.** A machine may carry cognitive load. A named person remains accountable for any consequential judgment about a learner.
+**Direct evidence** lets a reviewer inspect performance against a criterion. A learner identifies a faulty assumption, tests it against a source and revises the recommendation. A score without the task, conditions and scoring guide is hard to interpret.
 
-4. **Access is part of quality, not a separate kindness.** Personalization that widens the gap between advantaged and disadvantaged learners is a quality failure, whatever its test scores say.
+**Corroboration** helps test an interpretation. A learner interview may reveal that a supposedly optional subscription was essential. A tool record may show that a system began suggesting answers halfway through the term. Neither establishes competence by itself.
 
-5. **Quality is a practice, not a plaque.** It is reviewed continuously and improved in the open, never settled by a one-time stamp.
+**Contrary evidence** deserves a specific response. If the person who earned a high mark cannot explain a consequential choice, examine task design, access and scoring before drawing an inference. A discrepancy by itself establishes no misconduct.
+
+The seven standards set minimum evidence for a peer finding. Their examples illustrate possible evidence. Programs may substitute a method of comparable strength if both reviewers record why it tests the same claim.

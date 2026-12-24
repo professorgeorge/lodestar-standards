@@ -1,29 +1,33 @@
 ---
 id: engagement-process
 type: part
-title: How a Program Engages
-version: 1.0.0
-last_updated: 2026-06-22
+title: "How a program engages"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
-# How a Program Engages
+# How a program engages
 
-The legacy model reviewed a course once against a checklist and granted a time-limited certification. The Lodestar model replaces the single inspection with an ongoing practice. It asks more of a program, and it gives more back, because the work itself improves the program rather than merely judging it.
+## One review, two different judgments
 
-1. **An honest self-portrait.** The program describes, in its own words and against each dimension, how it works and where it falls short. This is a reasoned account, not a set of ticked boxes.
-2. **A living evidence portfolio.** The program keeps a current record of the outcome measures. The portfolio, not the syllabus, becomes the object of review.
-3. **Critical friends, not inspectors.** Reviewers are peers from comparable programs who engage in dialogue, ask the hard questions, and carry insight in both directions. The colleague replaces the gatekeeper.
-4. **A maturity continuum, not pass or fail.** A program locates itself on a developmental path for each dimension. The point is honest movement. An accurate "Emerging" is worth more than a flattering certificate.
-5. **A public commitment.** The program publishes its self-portrait and its direction of travel, so learners and the wider field can see what it is genuinely trying to do.
-6. **Standards that are versioned.** The Collaborative revises the framework on a known cadence and in the open. Programs are measured against the living standard, never a frozen one.
+The university asks whether it can substantiate a specific claim. Peers also describe how mature each practice is. A strong practice in one area cannot offset a failure elsewhere. The finding applies to the claim in scope. The profile guides improvement.
 
-## The maturity continuum
+1. **Agree on scope.** A faculty lead, learner partner and review chair sign the record before results are known. Record the edition of the standards, task conditions, eligible cohort, thresholds, evidence plan and dates. Identify who will act on a serious concern.
+2. **Collect evidence.** Use ordinary coursework where possible. Keep original work with the institution. Link coded observations across time and examine differences between paths. Invite confidential learner accounts.
+3. **Test the claim.** Two independent peers inspect the same sample, rate each criterion separately and record contrary evidence. The chair handles disagreements and issues a preliminary finding with reasons under the review protocol.
+4. **Respond and decide.** The program can correct facts and appeal. The institution assigns corrective work. Only a final, disclosure-checked summary goes public. Preserve adverse findings and scope limits.
+5. **Revisit.** Check each term, after material changes and at least annually with peers. Record the next review date and expiry. Archive superseded summaries with their dates.
 
-Each dimension is read against the same four stages. A program will sit at different stages on different dimensions, which is the point. The continuum describes a direction, not a verdict.
+## The developmental profile
 
-| Stage | What it looks like |
-|-------|--------------------|
-| **Emerging** | The program recognizes the dimension and has begun to act, but practice is uneven and evidence is thin. |
-| **Practicing** | The dimension is built into routine work, with evidence collected and used, though gaps remain. |
-| **Exemplary** | Practice is consistent and well evidenced, and the program can show its effect on durable learning. |
-| **Leading** | The program advances the field, sharing methods and evidence that help others improve. |
+Report one stage per standard. Use the highest level for which all earlier conditions also hold. Where evidence cannot support even Emerging, write **Unrated** and explain the gap. It is a recording convention outside the four stages.
+
+| Stage | Minimum evidence for that description |
+|---|---|
+| **Emerging** | A named owner has begun a documented action. Practice remains incomplete or uneven. |
+| **Practicing** | Both criteria are met in this cycle with evidence of routine use across the scope. |
+| **Exemplary** | At least two comparable cycles show sustained attainment and a tested improvement linked to learner outcomes, with an access check. |
+| **Leading** | Another setting has tested the shared method. The program discloses results, limits and what it learned from that independent use. |
+
+A self-assessment can start at any time. Only the independent process can yield a peer finding. Neither process authorizes a seal, ranking or accreditation claim.

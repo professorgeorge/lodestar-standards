@@ -1,21 +1,28 @@
 ---
 id: preamble
 type: part
-title: Why the Old Map No Longer Works
-version: 1.0.0
-last_updated: 2026-06-22
+title: "What does a credential promise?"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
-# Why the Old Map No Longer Works
+# What does a credential promise?
 
-The review model that has guided online course quality for two decades was built for a world that has quietly disappeared. It assumed a course was a fixed object: a syllabus, a sequence of modules, a set of readings, a bank of assessments, all assembled before anyone enrolled and reviewable in that frozen state. A trained peer could open the shell, check it against a rubric, and certify it. The logic held because the artifact a student moved through was more or less the artifact the reviewer had examined.
+Two students turn in the same accurate forecast. One chose the model, noticed that it counted a store twice and corrected the estimate. The other accepted a tool's first answer. A week later a store closes. Which graduate would you trust to revise the forecast and explain the decision?
 
-Three forces have pulled that logic apart.
+A reviewer can inspect the syllabus, read both submissions and still have no way to tell. The missing evidence is a decision the learner made under known conditions, followed by another opportunity to make it when the circumstances change.
 
-**The course is no longer fixed.** When a learner works beside a capable AI, the path through the material bends to that learner. Two students in the same course now have materially different experiences, different explanations, different practice, different pacing. You cannot certify a single artifact when there is no longer a single artifact to hold.
+## What Lodestar adds
 
-**The evidence of learning has become unreliable.** For most of the history of online education, a well-argued discussion post or a clean problem set stood in as proof that learning had happened. That inference is broken. A polished product now tells you very little about who, or what, produced the thinking behind it. Recent international evidence makes the point sharply: students given open access to general-purpose AI produced stronger work than their peers, yet that advantage faded, and sometimes reversed, the moment the tools were removed for an exam.
+Accreditors already ask how institutions assess learning and use the results. The [Higher Learning Commission's criteria](https://www.hlcommission.org/accreditation/policies/criteria/) and [ABET's computing criteria](https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-computing-programs-2026-2027/) give two examples. Australia's [TEQSA guidance](https://www.teqsa.gov.au/sites/default/files/2025-09/enacting-assessment-reform-in-a-time-of-artificial-intelligence.pdf) connects assurance of learning to preparation for work with AI.
 
-**The questions that matter most are not in the rubric.** Where does human judgment stay in control? What can the learner do when the machine is switched off? How does a program teach the discernment to know when to lean on a tool and when leaning on it defeats the purpose? The legacy rubric is mostly silent here, and reasonably so, because in the mid-2000s these were not yet questions anyone needed to ask.
+Lodestar gives review teams a method for examining one claim inside that work. Faculty identify the judgment a learner must own, specify what a tool may contribute and collect evidence under both conditions. Independent peers test the claim, including the evidence that might overturn it.
 
-None of this argues against rigor. It argues for more of it. The instinct behind course review, that quality should be named, made visible, and held to account rather than assumed, is exactly right and worth keeping. What needs replacing is not the commitment. It is the map.
+## Scope of the standards
+
+Here, **synthetic intelligence** includes systems that generate content, recommend paths or act on a user's behalf. The review follows the function wherever it appears, including in ordinary software. A program can participate without buying or deploying AI.
+
+The unit of review is one named outcome in a specified program, cohort, location and mode of delivery. Use it in online, hybrid or campus learning. Repeat for each claim you wish to make. One favorable finding cannot establish program-wide quality.
+
+The Second Edition applies to institutional self-assessment, independent peer review and the preparation of evidence for accreditation. The Lodestar Collaborative grants no accreditation or certification. Institutions retain responsibility for academic decisions. Accreditors determine how this evidence informs their procedures.

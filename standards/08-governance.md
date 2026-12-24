@@ -1,23 +1,31 @@
 ---
 id: governance
 type: standard
+title: "Governance the Learner Can Trust"
 number: 6
-title: Governance the Learner Can Trust
-principle: People can see how the machine touches them, and they can say no.
+principle: "People can understand, decline and challenge consequential uses of AI."
 status: active
-version: 1.0.0
-last_updated: 2026-06-22
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
 # 6. Governance the Learner Can Trust
 
-**Principle.** People can see how the machine touches them, and they can say no.
+**Principle.** People can understand, decline and challenge consequential uses of AI.
 
-Emerging law and policy keep returning to one line: a human stays in the loop on decisions that change a person's path, and learners keep the right to understand and to opt out. Trust is not a soft virtue here. It is a condition of quality, because a learner who cannot see or refuse how AI shapes their record has been made into a subject of the system rather than a participant in it.
+A signature helps only if the person signing can inspect the evidence, question the system and change the result. Test that authority on a difficult case. Apply these safeguards throughout the review and check local obligations separately.
 
 ## What a program shows
 
-- No AI system is the sole basis for a consequential decision about a learner, including the grade of record, placement, progression, or discipline. A named human is accountable for each.
-- The program audits its tools for bias across the groups it serves, and it publishes what it finds and what it changed.
-- Learner data is handled with dignity: collected sparingly, used for a stated purpose, governed by real consent, and refusable without academic penalty.
-- Learners are told, in plain language, where and how AI shapes their experience.
+- **6A. Put a person in charge.** For each consequential use, identify the accountable human and backup. Demonstrate a substantive check before the decision takes effect, the reasons given to the learner and a tested route to independent reconsideration. No automated decision or detector score can stand alone.
+- **6B. Control the data and the tool.** Inventory systems, versions, owners, delegated actions, recipients, data purposes and retention limits. Document local authorization, notice, consent where needed and a penalty-free alternative to vendor processing. Check accessibility, bias, permitted reuse, deletion, changes and fallback before use and after significant changes.
+
+## Evidence to inspect
+
+Trace one decision from input to correction. Inspect a redacted record of the human's analysis, the learner notice, the alternative path and an example of a complaint or rehearsal. Read the applicable vendor terms. Confirm who can stop the system and what happens to affected learners during an outage.
+
+**Example.** A model flags a placement response as weak. A faculty member checks the actual work, finds that the system lost a table and corrects the placement. The team checks other affected cases and informs learners how to request review.
+
+**Review question.** Could a learner contest a decision before losing the opportunity it controls?
+
+**Protection.** Escalate credible serious risks immediately under the review protocol. Keep student work, personal data and private prompts out of public repositories and unapproved services.

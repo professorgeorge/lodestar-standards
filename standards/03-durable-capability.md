@@ -1,22 +1,31 @@
 ---
 id: durable-capability
 type: standard
+title: "Durable Capability"
 number: 1
-title: Durable Capability
-principle: The course produces ability the learner keeps.
+principle: "Learners retain the judgment their credential promises."
 status: active
-version: 1.0.0
-last_updated: 2026-06-22
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
 # 1. Durable Capability
 
-**Principle.** The course produces ability the learner keeps.
+**Principle.** Learners retain the judgment their credential promises.
 
-Alignment of objectives to assessments was the heart of the old rubric. It still matters, but it is no longer enough, because a tool can now satisfy an objective on the learner's behalf. A 2026 course states its outcomes as things the learner can do on their own, names the conditions under which that ownership is verified, and designs for retention and transfer rather than hoping for them.
+A correct answer today may reflect a good prompt, a familiar example or genuine understanding. Asking the learner to apply the same principle later, when a familiar shortcut fails, gives the faculty a better basis for distinguishing them.
 
 ## What a program shows
 
-- Outcomes are written as capabilities the learner can perform unaided, with the meaning of "unaided" made explicit for each.
-- The design separates skills meant to be performed with AI from skills meant to be performed without it, and tells the learner which is which and why.
-- Retention and transfer are built into the design through spaced retrieval, performance at a delay, and application to problems unlike the ones practiced.
+- **1A. Define and test the independent step.** Faculty map the outcome to a decision the learner must make. They specify permitted functions, the rubric, critical errors, the cohort target and minimum participation before assessment. Direct performance meets both the learning target and the evidence rules in the review protocol.
+- **1B. Test retention and transfer.** Faculty set and justify an interval, change a material feature of the task and score the same underlying capability again. Show linked results, a check on comparable difficulty, coverage and the effect of missing observations. Both retention and transfer meet their declared targets.
+
+## Evidence to inspect
+
+Compare the original prompt with the delayed task. Ask a second faculty member to explain why changing the constraint requires a new decision. Check a learner who met the first standard and missed the second. Trace the feedback and the next opportunity to practice.
+
+**Example.** Students chose a denominator for a customer return rate. Six weeks later they must spot a misleading rate when customers can appear in more than one channel. Simply changing the numbers in last week's exercise would give little evidence of transfer.
+
+**Review question.** What would you still be willing to say about this cohort if everyone missing at follow-up had struggled?
+
+**Measures.** M1 independent performance, M2 durability and M3 transfer. Show M7 alongside each where disclosure is safe.

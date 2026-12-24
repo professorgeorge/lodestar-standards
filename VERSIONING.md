@@ -1,7 +1,7 @@
 # Versioning
 
-The framework carries a single version number in [VERSION](VERSION), written as
-`MAJOR.MINOR.PATCH`. The current release is **1.0.0**, the Founding Edition.
+The published framework carries a single version number in [VERSION](VERSION), written as
+`MAJOR.MINOR.PATCH`. The current release is **2.0.0**, the Second Edition.
 
 The scheme borrows from semantic versioning, adapted for a standards document. The question
 that decides which number moves is always the same: how much does this change what a program
@@ -45,9 +45,20 @@ Each standard file also carries its own `version` and `last_updated` in frontmat
 reader can see when that specific standard last moved, independent of the framework release.
 Per-file versions follow the same MAJOR.MINOR.PATCH logic scoped to that file.
 
+## Consultation drafts
+
+While an incompatible proposal is under review, the working tree may include a
+`DRAFT` marker with a prerelease identifier. It labels the proposed text and generated
+materials. The published VERSION and CITATION.cff remain unchanged. Use the
+release tag to read a published edition. Record the proposal under Unreleased.
+
+Only after the required review and decision, remove the marker, reconcile file
+versions and statuses, update the release metadata, site and change history,
+regenerate both editions and run the checks before tagging.
+
 ## Releases and tags
 
-Each framework release is tagged in Git (for example, `v1.0.0`) and recorded in
+Each framework release is tagged in Git (for example, `v2.0.0`) and recorded in
 [CHANGELOG.md](CHANGELOG.md). The build script stamps the version onto the generated Word
 edition, so a printed copy always names the version it came from.
 

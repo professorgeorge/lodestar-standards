@@ -1,22 +1,35 @@
 ---
 id: personalization
 type: standard
+title: "Personalization in the Service of Learning"
 number: 5
-title: Personalization in the Service of Learning
-principle: Adaptation serves mastery, not engagement metrics or time on the platform.
+principle: "Different learning paths must preserve access to the same standard."
 status: active
-version: 1.0.0
-last_updated: 2026-06-22
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
 # 5. Personalization in the Service of Learning
 
-**Principle.** Adaptation serves mastery, not engagement metrics or time on the platform.
+**Principle.** Different learning paths must preserve access to the same standard.
 
-Adaptive systems optimize for whatever they are pointed at. Point them at engagement and they will hold attention without teaching much. The discipline here is to keep personalization aimed at durable learning, to keep its logic legible to the human inside it, and to check, rather than assume, that it closes gaps between groups instead of quietly widening them.
+A recommendation to repeat an exercise may help one learner and keep another from reaching a required task. Review what happens after the recommendation, including who can reverse it and how the program checks the effect.
 
 ## What a program shows
 
-- The adaptive logic is pedagogically motivated and can be explained in plain language to both learners and reviewers.
-- The system optimizes for durable learning, not for engagement, completion theater, or a vendor's preferred numbers.
-- Personalization is checked for its effect on equity, and it narrows outcome gaps across the groups a program serves rather than widening them.
+- **5A. Explain the route.** Document what triggers a change in practice, pace or opportunity. Trace contrasting paths to the same outcome and scoring standard. Demonstrate an accessible alternative with equivalent cost, timing and instructional support. Test the process for requesting a change.
+- **5B. Examine unequal effects.** Compare opportunity, participation and performance across paths and relevant groups. Apply a predeclared rule for investigating a gap. Record the inquiry, corrective action and recheck. Where counts risk disclosure, use a protected qualitative review and bound the conclusion.
+
+## Evidence to inspect
+
+Walk a learner's route through a unit. Compare it with a learner who declined the tool. Inspect which tasks each could reach, what each paid and how long each had to wait. Ask a staff member to reverse a mistaken recommendation.
+
+**Example.** A tutor sends students with short written responses to remedial practice. A review finds that some already met the criterion in a supported oral exercise. Faculty change the routing rule and check access at the next offering.
+
+## If the program uses a common path
+
+Document the common sequence, how learners obtain support and whether access barriers create different experiences. Both criteria still apply. No adaptive system purchase is required.
+
+**Review question.** Who loses an opportunity to demonstrate mastery when the recommendation is wrong?
+
+**Measure.** M7 equity of outcomes, with a separate account of who could reach the task. An observed gap warrants inquiry. It cannot identify a cause on its own.

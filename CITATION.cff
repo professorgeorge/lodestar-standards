@@ -3,10 +3,9 @@ title: The Lodestar Standards for Digital Learning Quality
 message: "If you use or adapt this framework, please cite it."
 type: dataset
 abstract: >-
-  A community-maintained, openly versioned framework for defining, assessing, and improving
-  the quality of digital education in the age of capable AI. The framework moves the
-  definition of quality from the course to the learner, organized around the Lodestar Test:
-  what can the learner still do when the tools are taken away.
+  The Second Edition provides seven standards, fourteen criteria and eight measures
+  for reviewing evidence of student learning. It examines independent judgment,
+  responsible use of artificial intelligence and transfer to new situations after a delay.
 authors:
   - family-names: George
     given-names: Babu
@@ -14,8 +13,10 @@ authors:
     affiliation: Alcorn State University
     orcid: "https://orcid.org/0000-0002-2791-828X"
   - name: "The Lodestar Collaborative"
-version: 1.0.0
-date-released: "2026-06-22"
+version: 2.0.0
+date-released: "2026-12-24"
+repository-code: "https://github.com/professorgeorge/lodestar-standards"
+url: "https://professorgeorge.github.io/lodestar-standards/"
 license: CC-BY-4.0
 keywords:
   - digital learning

@@ -1,34 +1,31 @@
-# Building the Word edition
+# Build the guide and offline reader
 
-The Markdown under `standards/`, `handbook/`, `instruments/`, `examples/`, and `briefs/`
-is the canonical source. The Word document is generated from it, so no one edits the `.docx`
-by hand.
+Run from the repository root with Python 3.9 or newer and Pandoc on PATH. If necessary, set the PANDOC environment variable to its executable path. The Word build also uses python-docx.
 
-## Build it
-
-```bash
-./build.sh                 # writes Lodestar-Standards.docx
-./build.sh MyName.docx     # choose the output filename
+```sh
+python -m pip install "python-docx>=1.1,<2"
+python tools/build-docx/build.py --html reader.html --docx tools/build-docx/Lodestar-Standards.docx
+python tools/build-docx/extract.py tools/build-docx/Lodestar-Standards.docx output
+python tools/check.py
+node --test tools/rivergate.test.js
 ```
 
-You need [pandoc](https://pandoc.org/installing.html) installed. The script reads the file
-order from `manifest.txt`, strips each file's frontmatter, inserts page breaks between
-sections, stamps the current `VERSION` onto the title, and builds a table of contents.
+Each build flag can be used alone. Pass an existing destination directory to the builder. The optional Bash wrapper still accepts a filename relative to this folder, for example `bash build.sh MyGuide.docx`. The extraction step creates separate Word copies of the leadership briefs and review forms in the output folder.
 
-## House styling (optional)
+## Sources and versions
 
-Drop a `reference.docx` in this directory and the script will style the output from it.
-To create a starting point you can customize in Word:
+[manifest.txt](manifest.txt) sets reading order. Lines beginning with a hash and a space name groups. Each chapter has YAML frontmatter and exactly one top-level heading. The reader links to the stable frontmatter ID. Edit the Markdown, [reader template](reader.html.in), [cover metadata](metadata.yaml) or [style rules](style.py) and regenerate. Keep the generated root reader in the same change as its source.
 
-```bash
-pandoc -o reference.docx --print-default-data-file reference.docx
-```
+[reference.docx](reference.docx) supplies the underlying styles. The build adds heading pagination, a linked contents page, running headers, page fields and table formatting. For future consultations a DRAFT marker takes priority over VERSION. The release workflow rejects tags that would ship a draft or mismatch VERSION.
 
-Edit the styles (Title, Heading 1, Heading 2, Normal, Table) in that file, save it, and
-rebuild. Suggested house styles: Georgia for body, a sans for headings, a deep navy for
-heading text, and light table borders.
+## Print and distribution
 
-## Changing what goes in, or the order
+Open the generated Word file and update all fields after pagination (Ctrl+A, F9 in Word for Windows). Check the contents and the last lines of tables. Export to PDF with heading bookmarks and document tags. Print layouts may vary with available fonts and renderer. Only distribute the generated edition. The style reference is for the build.
 
-Edit `manifest.txt`. Lines beginning with `#` are ignored. Paths are relative to the
-repository root.
+For the offline site, retain the relative locations of `index.html`, `reader.html` and `tools/rivergate.js`. Only external source and repository links require a connection.
+
+For a release, update the fields in all three Word documents and export each
+to `output/pdf/` under its matching filename. After visual inspection run
+`python tools/build-docx/package.py` to populate `downloads/` and create the
+offline ZIP. Include the publication copies and the generated reader in the
+release commit. The tag workflow attaches those checked copies to GitHub Releases.

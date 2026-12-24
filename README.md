@@ -1,77 +1,52 @@
 # The Lodestar Standards for Digital Learning Quality
 
-A framework for defining, seeing, and improving the quality of digital education in the age of capable AI. Community-maintained, openly versioned, and free to adopt.
+**Second Edition, version 2.0.0**
 
-**Current version:** 1.0.0 (Founding Edition, 2026)
-**License:** content under [CC BY 4.0](LICENSE); tooling under MIT (see `tools/`).
-**Maintained by:** the Lodestar Collaborative ([MAINTAINERS.md](MAINTAINERS.md)).
+Published 24 December 2026 by the Lodestar Collaborative, convened by Dr. Babu George.
 
----
+[Visit the website](https://professorgeorge.github.io/lodestar-standards/) · [Read the guide](https://professorgeorge.github.io/lodestar-standards/reader.html) · [Download the review kit](https://professorgeorge.github.io/lodestar-standards/downloads/Lodestar-Review-Kit.zip)
 
-## The idea in short
+Two learners submit the same correct forecast. One caught a duplicate transaction. The other accepted the first suggestion a tool offered. How would a reviewer tell which graduate could make the next decision?
 
-Quality used to be a property of the course. You could inspect a fixed shell against a checklist before a single student arrived. Capable AI has dissolved that, because the path through a course now bends to each learner, and a polished assignment no longer proves who did the thinking.
+Lodestar gives universities and accreditation teams a method for testing a specific credential promise. Observe independent judgment, examine how a learner uses or refuses AI, then change the problem and check again after a delay. Keep assistive technology and equivalent ways to demonstrate the skill. The seven standards ask whether the evidence is trustworthy and whether the institution acts responsibly.
 
-The Lodestar Standards move the definition of quality from the course to the learner. The whole framework turns on one question, the **Lodestar Test**: what can the learner still do when the tools are taken away? Seven standards put that question to work, programs locate themselves on a four-stage maturity continuum instead of passing or failing, and quality is reviewed continuously by peers rather than stamped once.
+## For a first meeting
 
-## Why it lives on GitHub
+Begin with the [three-page leadership brief](downloads/Lodestar-Brief.pdf). The [full handbook](downloads/Lodestar-Standards.pdf) includes the seven standards, 14 criteria, eight measures and a worked example. Use the [editable forms](downloads/Lodestar-Review-Forms.docx) to prepare a review.
 
-A quality framework that claims to keep pace with AI cannot be frozen in a PDF. Keeping the source in plain Markdown means every change is proposed in the open, discussed, recorded, and attributable. Anyone can read the full history, suggest an edit, or fork the framework for their own context. That is the versioned, community-driven process the framework asks of the programs it serves, applied to the framework itself.
+The kit includes offline copies of the guide and interactive case. Extract the files together and open `index.html`. The fictional case stores nothing and sends no data.
 
-## How the repository is organized
+| Who | Start here | Decision |
+|---|---|---|
+| Provost or dean | [Leadership brief](briefs/executive-brief.md) and [12-week review cycle](briefs/review-cycle.md) | Select one program outcome, approve time and set a cost ceiling. |
+| Accreditation team | [Accreditation crosswalk](briefs/accreditor-brief.md) | Trace a self-study claim to student work and identify what remains outside its scope. |
+| Faculty and learner partners | [The Lodestar Test](standards/02-the-lodestar-test.md) and [learner notice](instruments/learner-notice.md) | Define the judgment to observe and preserve equivalent access. |
+| Reviewers | [Handbook](handbook/reviewers-handbook.md) and [practice cases](examples/calibration.md) | Calibrate independently and record disagreements before a live review. |
 
-| Path | What lives there |
-|------|------------------|
-| `index.html` | The public landing page, served by GitHub Pages. |
-| `standards/` | The framework itself, one file per part and per standard. |
-| `handbook/` | The reviewer's handbook (how a peer review runs). |
-| `instruments/` | The self-assessment worksheet programs fill in. |
-| `examples/` | Worked examples that show the tools in motion. |
-| `briefs/` | Short briefs aimed at specific audiences. |
-| `tools/build-docx/` | Generates the formatted Word edition from the Markdown source. |
-| `.github/` | Issue and pull-request templates that structure proposals. |
+For a ten-minute demonstration, give the audience [Rivergate's exercise](examples/worked-example-rivergate.md). Ask whether 24 successes in 30 returning learners justify a claim about 36 eligible learners. Inspect the [evidence](examples/rivergate-record.md) and [finding](examples/rivergate-finding.md). On the site, try three successful returns, then switch on the automated block. Discuss which rule takes priority.
 
-The Markdown under `standards/`, `handbook/`, `instruments/`, `examples/`, and `briefs/` is the **canonical source**. The Word document is a generated release artifact and is never edited directly.
+## Run a review
 
-## Reading order
+1. Read the [scope](standards/00-preamble.md), [principles](standards/01-first-principles.md) and [engagement process](standards/11-engagement-process.md). Sign the [program self-assessment](instruments/self-assessment.md) before viewing results.
+2. Review [durability](standards/03-durable-capability.md), [integrity](standards/04-integrity-by-design.md), [AI partnership](standards/05-partnership-with-ai.md), [human support](standards/06-human-core.md), [personalization](standards/07-personalization.md), [governance](standards/08-governance.md) and [improvement](standards/09-living-practice.md).
+3. Specify the [eight measures](standards/10-outcome-measures.md) and [missing evidence rules](handbook/evidence-rules.md) in an [evidence register](instruments/evidence-register.md).
+4. Follow the [review protocol](handbook/review-protocol.md), complete separate [decision records](instruments/decision-record.md) and allow [correction and appeal](handbook/due-process.md). Keep student data and complaints out of GitHub.
+5. Maintain the [program coverage record](handbook/program-review.md). A single finding cannot substantiate a whole credential.
 
-1. [Why the Old Map No Longer Works](standards/00-preamble.md)
-2. [First Principles](standards/01-first-principles.md)
-3. [The Lodestar Test](standards/02-the-lodestar-test.md)
-4. The seven standards: [Durable Capability](standards/03-durable-capability.md), [Integrity by Design](standards/04-integrity-by-design.md), [Partnership with AI](standards/05-partnership-with-ai.md), [The Human Core](standards/06-human-core.md), [Personalization](standards/07-personalization.md), [Governance](standards/08-governance.md), [Living Practice](standards/09-living-practice.md)
-5. [Outcome Measures for the AI Era](standards/10-outcome-measures.md)
-6. [How a Program Engages](standards/11-engagement-process.md)
-7. [The Opportunity](standards/12-the-opportunity.md)
+## Evidence and governance
 
-Companion material: the [Reviewer's Handbook](handbook/reviewers-handbook.md), the [Self-Assessment Instrument](instruments/self-assessment.md), a [worked example](examples/worked-example-rivergate.md), and the [executive brief](briefs/executive-brief.md).
+Read the [research rationale](standards/12-the-opportunity.md), [sources](standards/13-sources.md) and [guide to the Second Edition](REVIEW.md). Rivergate is fictional. Institutions set and justify their own targets. Lodestar reviews confer no accreditation or certification.
 
-## Propose a change
+The [Lodestar Collaborative](MAINTAINERS.md) stewards the project. See [governance](GOVERNANCE.md), [versioning](VERSIONING.md), [change history](CHANGELOG.md) and [contribution guidance](CONTRIBUTING.md). [VERSION](VERSION) and [CITATION.cff](CITATION.cff) describe the published release. The [Founding Edition](https://github.com/professorgeorge/lodestar-standards/tree/v1.0.0) remains available for historical reference.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). The short version: open an issue with the matching template, or open a pull request that edits the relevant file and explains why. Every change to a standard records its rationale, so the reasoning travels with the text.
+## Build and verify
 
-## Build the Word edition
+Markdown in `standards/`, `handbook/`, `instruments/`, `examples/` and `briefs/` is canonical. Regenerate the reader after source edits. The files in `downloads/` are the publication copies. See [build instructions](tools/build-docx/README.md).
 
-```bash
-cd tools/build-docx
-./build.sh          # requires pandoc; writes Lodestar-Standards.docx
+```sh
+python tools/build-docx/build.py --html reader.html --docx tools/build-docx/Lodestar-Standards.docx
+python tools/check.py
+node --test tools/rivergate.test.js
 ```
 
-See [tools/build-docx/README.md](tools/build-docx/README.md) for options and styling.
-
-## Govern and version
-
-- How decisions get made: [GOVERNANCE.md](GOVERNANCE.md)
-- How versions work: [VERSIONING.md](VERSIONING.md)
-- What changed and when: [CHANGELOG.md](CHANGELOG.md)
-
-## Cite it
-
-Citation metadata is in [CITATION.cff](CITATION.cff). GitHub renders a "Cite this repository" button from it.
-
-## Website
-
-`index.html` is a self-contained landing page with no build step. Turn on GitHub Pages
-(Settings → Pages → Deploy from a branch → `main` → `/root`) and it publishes at
-`https://USERNAME.github.io/lodestar-standards/`. Before you do, open `index.html` and replace
-`USERNAME` with your GitHub username so the links point to your repository.
-
+The site can be served from the repository root with GitHub Pages. No remote fonts, tracking services or server-side application are required. [Content is CC BY 4.0 and tooling is MIT](LICENSE).

@@ -3,6 +3,11 @@ tools/build-docx/Lodestar-Standards*.docx
 tools/build-docx/_build/
 tools/build-docx/*.pdf
 *.pdf
+!/downloads/*.pdf
+__pycache__/
+/Lodestar-Standards.docx
+/output/*.zip
+/output/Lodestar-*.docx
 
 # OS and editor cruft
 .DS_Store

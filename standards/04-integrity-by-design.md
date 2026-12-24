@@ -1,22 +1,31 @@
 ---
 id: integrity-by-design
 type: standard
+title: "Integrity by Design"
 number: 2
-title: Integrity by Design
-principle: Demonstrating learning requires the learner's own thinking.
+principle: "The evidence reveals the learner's own reasoning."
 status: active
-version: 1.0.0
-last_updated: 2026-06-22
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
 # 2. Integrity by Design
 
-**Principle.** Demonstrating learning requires the learner's own thinking.
+**Principle.** The evidence reveals the learner's own reasoning.
 
-Trying to catch unauthorized AI use after the fact is a contest the institution loses a little more each month. The answer is to move integrity upstream into the design of the task itself, so that the only way through is the learner's own cognition, or so that the reasoning is visible while it happens. This reframes academic integrity from a policing function into a design function, which is where it belonged all along.
+The more a final product can be delegated, the more a reviewer needs to see the decision behind it. A well-designed follow-up can elicit that decision without requiring continuous surveillance or asking students to surrender private conversations.
 
 ## What a program shows
 
-- High-stakes evidence of core capability is gathered under conditions the program can vouch for, such as an oral defense, a live demonstration, supervised performance, or an authentic product the learner explains in conversation.
-- Process is visible alongside product: drafts, decisions, dead ends, and revisions, not only the finished piece.
-- Where AI is permitted in an assessment, the task measures something the tool cannot hand over, such as judgment, critique, integration, or the quality of the learner's direction and evaluation of the output.
+- **2A. Map consequential assessments.** List every task in scope that can determine a grade of record, placement, progression or award. Identify the reasoning each task tests, permitted assistance and how an assessor connects the work to the learner. Demonstrate coverage for every such task.
+- **2B. Verify the scoring.** Show contrasting responses, the scoring guide, original independent ratings on a common sample and resolution of discrepancies. Meet the predeclared agreement rule on a valid scoring round. Give each learner an accessible way to explain, challenge or repeat a disputed demonstration.
+
+## Evidence to inspect
+
+Pick a strong submission and one near the threshold. Change one assumption and inspect the learner's response. Check whether assessors applied the same standard across response formats. Confirm that the follow-up question tests the outcome it was designed to reveal.
+
+**Example.** A design team submits one proposal. Each member separately explains one trade-off and revises the plan after the budget changes. The assessor accepts a written, spoken or supported communication response when the mode itself is outside the outcome.
+
+**Review question.** Could a learner meet the threshold by passing along a plausible answer without understanding its implications? If so, redesign the task before relying on the result.
+
+**Measures.** M8 integrity coverage and a separate record of scorer agreement. A detection score cannot establish authorship or justify discipline.

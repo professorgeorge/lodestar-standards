@@ -48,6 +48,14 @@ file. Tooling and the build script read them, so the fields are not decoration.
 
 ## Review
 
+Keep all learner data, confidential case details and complaints out of issues,
+pull requests and examples. Share only cleared aggregate results or invented
+cases marked as fictional. Follow the institution's private reporting process
+for individual concerns.
+
+After a source edit, [rebuild and check the guide](tools/build-docx/README.md).
+Use [REVIEW.md](REVIEW.md) to see the rationale for the Second Edition.
+
 A maintainer reviews every pull request against [GOVERNANCE.md](GOVERNANCE.md). Substantive
 changes sit open for community comment before merge. The aim is not speed for its own sake;
 it is a standard the field can trust.

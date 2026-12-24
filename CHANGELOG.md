@@ -6,7 +6,23 @@ policy in [VERSIONING.md](VERSIONING.md).
 
 ## [Unreleased]
 
-Nothing yet. Open a pull request to propose the first change.
+## [2.0.0] — 2026-12-24
+
+The Second Edition changes the Lodestar Test and the evidence required of programs.
+Use the [transition guide](REVIEW.md) when moving from the Founding Edition.
+Previous stage descriptions do not establish a finding under version 2.0.0.
+
+### Changed
+
+- Retain seven standards and four maturity stages. Specify 14 criteria and
+  distinguish independent judgment, assisted work and later transfer.
+- Add missing-data rules, independent peer review, protective holds,
+  appeals, expiry, renewal and program-wide coverage.
+- Add a learner notice, evidence register, decision record, calibration cases,
+  accreditation crosswalk, pilot plan and a numerical Rivergate example.
+- Replace broad empirical assertions with linked research and bounded claims.
+- Publish the handbook, leadership brief and review forms in Word and PDF.
+  Include the offline reader and interactive Rivergate case in the review kit.
 
 ## [1.0.0] — 2026-06-22
 
@@ -30,5 +46,6 @@ The Founding Edition. First public release of the framework.
   code of conduct, citation metadata, and issue and pull-request templates.
 - A build tool that generates the formatted Word edition from the Markdown source.
 
-[Unreleased]: https://example.org/lodestar-standards/compare/v1.0.0...HEAD
-[1.0.0]: https://example.org/lodestar-standards/releases/tag/v1.0.0
+[Unreleased]: https://github.com/professorgeorge/lodestar-standards/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/professorgeorge/lodestar-standards/releases/tag/v2.0.0
+[1.0.0]: https://github.com/professorgeorge/lodestar-standards/tree/v1.0.0

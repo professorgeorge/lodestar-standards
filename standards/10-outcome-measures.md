@@ -1,24 +1,25 @@
 ---
 id: outcome-measures
 type: part
-title: Outcome Measures for the AI Era
-version: 1.0.0
-last_updated: 2026-06-22
+title: "Eight measures for review"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
-# Outcome Measures for the AI Era
+# Eight measures for review
 
-Completion rates, satisfaction surveys, and raw assessment scores measured what was easy to count. In an AI-saturated course they can all rise while real learning falls, because a confident, hollow performance is now cheap to produce. The measures below aim at what actually matters. They are harder to game, and they put the learner, not the artifact, at the center.
+Record the cohort, dates, outcome, permitted functions and scoring rule with every result. Count each learner once per specified checkpoint unless the unit below is a task. Fix the attempt rule before testing. Give counts beside percentages, including eligible, observed, missing and excluded with reasons. Report zero denominators as **unobserved**.
 
-| Measure | What it captures, and what it replaces |
-|---------|----------------------------------------|
-| **Unaided capability** | Performance on core outcomes with the tools removed. The anchor metric of the whole framework. Replaces raw scores that no longer reveal who did the thinking. |
-| **Capability durability** | Performance weeks or months later, not only at the moment of instruction. Distinguishes learning that stuck from learning that evaporated. |
-| **Transfer distance** | Performance on problems unlike the ones practiced. Separates genuine understanding from pattern-matched answers. |
-| **Reliance calibration** | How well a learner judges when to use AI and when to withhold it, measured on tasks that reward correct restraint as much as correct use. |
-| **Override quality** | How reliably a learner catches and corrects wrong or biased machine output rather than accepting it. |
-| **Belonging and being known** | Validated measures that learners feel part of a community and known by a human. A leading indicator of persistence. |
-| **Equity of outcomes** | Gaps in every measure above, tracked across the groups a program serves, with the aim of closing them. |
-| **Integrity-by-design coverage** | The share of high-stakes evidence gathered under conditions the program can vouch for. A design metric, not a count of violations caught. |
+| Measure | Calculation and interpretation |
+|---|---|
+| **M1. Independent capability** | Learners who meet the independent rubric divided by those assessed. Show assessed over eligible and critical errors separately. |
+| **M2. Durability** | Among initial M1 successes, count those meeting the same criterion again divided by those reassessed. Report the interval, return rate among initial successes and later results for initial non-successes separately. |
+| **M3. Transfer** | Learners meeting the criterion on a materially changed task divided by those attempting it. Identify the change, timing and eligible group. A delayed task can serve M2 and M3. Disclose overlap. |
+| **M4. Reliance calibration** | Report two rates separately. Count justified acceptance of sound advice among learners given that case, and justified refusal of inappropriate advice among those given that case. Use a fixed pair or prespecify aggregation. |
+| **M5. Override quality** | Learners who detect, verify and safely correct or escalate a planted error divided by those given the exercise. Report critical misses. Distinguish a justified refusal from a completed correction. |
+| **M6. Belonging and being known** | Report favorable valid responses over valid responses for each item, and response coverage over invitees. Give wording, scale and cut point. Check against accounts from learners and service records. |
+| **M7. Equity of outcomes** | For each relevant measure, subtract the prespecified comparison group's rate from the focal group's rate in percentage points. Show both denominators, access and missingness. Suppress unsafe cells and recoverable complements. |
+| **M8. Integrity coverage** | Count consequential tasks with verified reasoning and an accessible equivalent divided by all consequential tasks in scope. Inspect each uncovered task. A high average cannot excuse one uncovered decision. |
 
-**A note on speed.** AI can compress time-to-mastery, and that is worth measuring. It counts only when paired with durability, so the framework never rewards a fast result that does not last.
+Use the same task definitions over time. Record changes to the tool or assessment. Report speed only alongside retention. Completion and persistence remain useful context.

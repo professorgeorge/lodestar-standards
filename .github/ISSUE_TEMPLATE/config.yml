@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Question or discussion
-    url: https://example.org/lodestar-standards/discussions
-    about: For open questions that are not yet a concrete proposal.
+  - name: Contribution guidance
+    url: https://github.com/professorgeorge/lodestar-standards/blob/main/CONTRIBUTING.md
+    about: Review how to propose a change. Keep learner records and private complaints out of public issues.

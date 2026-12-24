@@ -1,51 +1,39 @@
 ---
 id: self-assessment
 type: instrument
-title: The Self-Assessment Instrument
-version: 1.0.0
-last_updated: 2026-06-22
+title: "Program self-assessment"
+status: active
+version: 2.0.0
+last_updated: 2026-12-24
 ---
 
-# The Self-Assessment Instrument
+# Program self-assessment
 
-A program can use this worksheet on its own, before any peer conversation, to locate itself honestly against the seven dimensions. It is not a score to total. It is a map of where to move next. Revisit it each term.
+Complete before collecting results. Replace bracketed prompts locally. Keep sensitive material in the institutional record. Use coded evidence references on all copies. Record changes by date and preserve the signed original.
 
-Program: ______________________________________________
+## Scope agreement
 
-Term: _________________________________________________
+| Field | Program entry |
+|---|---|
+| Claim and limits | [Outcome, critical judgment, credential level, what this review excludes] |
+| Coverage | [Program, sites, modes, cohort dates, eligible roster count, exclusions and reasons] |
+| Conditions | [Which functions are allowed, withheld or simulated, tool version and equivalent access route] |
+| People and authority | [Faculty lead, learner partner, chair, peers, appeal officer, data steward and escalation contact] |
+| Record controls | [Notice, authorization, storage, access, retention, deletion, suppression rule and complaints route] |
+| Approval | [Standards version, dated sign-offs, conflicts resolved, review date, change triggers and expiry] |
 
-Completed by: _________________________________________
+## Evidence and growth
 
-Date: _________________________________________________
+Use Emerging, Practicing, Exemplary or Leading only where supported. Otherwise enter Unrated. Complete the evidence register for every criterion before seeking a finding.
 
-## How to use it
+| Standard | Stage and evidence IDs | Gap, owner and next action date |
+|---|---|---|
+| 1. Durable capability | [Stage and records] | [Action] |
+| 2. Integrity by design | [Stage and records] | [Action] |
+| 3. Partnership with AI | [Stage and records] | [Action] |
+| 4. Human core | [Stage and records] | [Action] |
+| 5. Personalization | [Stage and records] | [Action] |
+| 6. Governance | [Stage and records] | [Action] |
+| 7. Living practice | [Stage and records] | [Action] |
 
-- For each dimension, mark the stage that matches your evidence, not your aspiration.
-- A stage you cannot point to evidence for is one stage too high.
-- In the last column, name the evidence you would show a skeptical colleague, and the single next move that would advance you one stage.
-
-## The worksheet
-
-For each dimension, circle one stage and fill the last column.
-
-| Dimension (principle) | Mark one stage | Evidence we can show, and our next move |
-|-----------------------|----------------|------------------------------------------|
-| **1. Durable Capability** — Ability the learner keeps. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-| **2. Integrity by Design** — The learner's own thinking. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-| **3. Partnership with AI** — Use the tools, and judge when not to. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-| **4. The Human Core** — Human attention where only a human will do. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-| **5. Personalization** — Adaptation serves mastery, not metrics. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-| **6. Governance** — Learners can see the machine, and say no. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-| **7. Living Practice** — Reviewed continuously, improved openly. | Emerging / Practicing / Exemplary / Leading | Evidence: <br><br> Next move: |
-
-## Overall reflection
-
-Across the seven, where are we strongest, and how do we know?
-
-_______________________________________________________________________
-
-If we could move only one dimension forward this term, which one, and what is the first step?
-
-_______________________________________________________________________
-
-> When in doubt on any dimension, return to the one question that anchors the whole framework: what can the learner still do when the tools are taken away?
+**Challenge the case.** Which missing learners, alternative explanation or contrary example might change our conclusion? [Record the strongest objection and the evidence needed to answer it.]
