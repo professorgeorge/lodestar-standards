@@ -19,7 +19,7 @@ def extract(book, folder, group, title, filename):
     body = doc._element.body
     for part in list(body):
         current = boundaries.get(part, current)
-        if current != group and part.tag != qn("w:sectPr"):
+        if current not in (group if isinstance(group, tuple) else (group,)) and part.tag != qn("w:sectPr"):
             body.remove(part)
     doc.paragraphs[0].paragraph_format.page_break_before = False
     section = doc.sections[0]
@@ -39,3 +39,6 @@ if __name__ == "__main__":
     extract(args.book, args.folder, "Leadership briefs", "Leadership brief",
             "Lodestar-Brief.docx")
     extract(args.book, args.folder, "Forms", "Review forms", "Lodestar-Review-Forms.docx")
+
+    extract(args.book, args.folder, ("Agency operations", "Agency records"),
+            "Agency operations and records", "Lodestar-Agency.docx")

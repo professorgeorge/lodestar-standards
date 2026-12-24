@@ -4,8 +4,8 @@ type: standard
 title: "The Irreplaceable Human Core"
 number: 4
 principle: "Every learner has a reachable person who can help them improve."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 

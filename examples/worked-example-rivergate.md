@@ -3,8 +3,8 @@ id: worked-example-rivergate
 type: example
 title: "Rivergate’s forecast exercise"
 fictional: true
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -14,7 +14,7 @@ last_updated: 2026-12-24
 
 ## The claim
 
-Rivergate State's online Applied Data Analytics certificate promises that learners in one cohort of 40 can detect a distorted sales forecast, justify a correction and challenge bad automated advice, including on a different problem six weeks later. The certificate as a whole is outside scope.
+Rivergate State's online Applied Data Analytics certificate promises that learners in one cohort of 40 can detect a distorted sales forecast, justify a correction and challenge bad automated advice, including on a different problem six weeks later. The combined promise requires M1, the shared delayed task, both advice decisions and safe correction. It covers a simulation.
 
 ## Try the assessment
 

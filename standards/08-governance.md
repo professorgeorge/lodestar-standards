@@ -4,8 +4,8 @@ type: standard
 title: "Governance the Learner Can Trust"
 number: 6
 principle: "People can understand, decline and challenge consequential uses of AI."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -18,7 +18,7 @@ A signature helps only if the person signing can inspect the evidence, question 
 ## What a program shows
 
 - **6A. Put a person in charge.** For each consequential use, identify the accountable human and backup. Demonstrate a substantive check before the decision takes effect, the reasons given to the learner and a tested route to independent reconsideration. No automated decision or detector score can stand alone.
-- **6B. Control the data and the tool.** Inventory systems, versions, owners, delegated actions, recipients, data purposes and retention limits. Document local authorization, notice, consent where needed and a penalty-free alternative to vendor processing. Check accessibility, bias, permitted reuse, deletion, changes and fallback before use and after significant changes.
+- **6B. Control the data and the tool.** Inventory systems, versions, owners, delegated actions, recipients, data purposes and retention limits. Document local authorization, notice, consent where needed and a penalty-free alternative to vendor processing. Check accessibility, bias, permitted reuse, deletion, changes and fallback before use and after significant changes. Complete applicable technology tests, including fallback.
 
 ## Evidence to inspect
 

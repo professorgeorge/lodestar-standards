@@ -44,3 +44,8 @@ changes follow the weight of the change, as defined in [VERSIONING.md](VERSIONIN
 Anyone may fork the framework for a different context, under CC BY 4.0. Forking is a feature,
 not a failure. If a fork proves a better idea, the Collaborative would rather adopt it than
 defend its own.
+
+
+## Separation of roles
+
+Project maintainers decide what the open publication contains. The [agency charter](agency/charter.md) is a proposed model for a separately constituted body. Stewardship conveys no appointment, vote, recognition or authority in an accreditation case. Adoption, independent public oversight and any external recognition require their own documented decisions. Keep case evidence and personal data outside this repository.

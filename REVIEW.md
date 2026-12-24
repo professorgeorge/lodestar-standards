@@ -1,31 +1,18 @@
-# Moving to the Second Edition
+# Moving from the Second Edition to the Third Edition proposal
 
-The Lodestar Standards for Digital Learning Quality, version 2.0.0, retain the seven standards and four stages of the Founding Edition. The central change is the distinction between **the maturity of a program's practice** and **the evidence for a particular claim about learning**.
+The Second Edition remains available through its [release](https://github.com/professorgeorge/lodestar-standards/releases/tag/v2.0.0). Preserve its findings, evidence and expiry under the edition actually used.
 
-A program may have excellent mentoring and still lack enough follow-up evidence to establish retention. Its review record should make both conclusions visible.
+## Why these changes matter
 
-## What changes for institutions
+Separate success rates can conceal different learners meeting different requirements. A tool may change permissions without changing its name. An agency may reproduce a scoring decision while missing a serious harm. The new requirements could change findings and therefore follow the major-version process.
 
-| Question | Second Edition practice |
-|---|---|
-| What must a graduate be able to do independently? | Name the critical decision, withhold only the function that would supply the answer and preserve access supports. |
-| How does a learner work with AI? | Include useful advice and a plausible error. Examine the learner's reasons for using, correcting, refusing or escalating each suggestion. |
-| How much learning lasts? | Revisit the judgment after a defined interval in a different context. Report participation, missing cases and the range of possible results for the eligible cohort. |
-| How do peers reach a finding? | Two reviewers independently evaluate 14 criteria. They preserve disagreements, apply the published rules in order and provide an independent route for appeal. |
-| What happens when a tool changes? | Identify dependent claims and suspend any that rely on evidence the change may invalidate. Verify affected criteria before reinstatement. |
-| How far does a finding extend? | List each outcome and delivery route separately. Keep unreviewed, expired and disputed claims visible. |
+1. Choose the [university or organizing board route](briefs/system-map.md). Confirm the exact version. Never transfer a learning finding into accreditation status.
+2. For a new learning cycle, use the [measurement plan](instruments/measurement-plan.md) and [M9 protocol](handbook/joint-attainment.md). Reuse old work only when conditions and authorized linkage support the new interpretation. Set thresholds prospectively.
+3. Apply the [evidence matrix](handbook/evidence-matrix.md) to all 14 criteria. Apply the [technology tests](handbook/technology.md) including each relevant lower-level control. Reconcile holds, expiry and suspended rows before publication.
+4. Board teams should test the [agency procedures](agency/mandate.md) using fictional records before considering adoption. Verify each [recognition requirement](agency/recognition-map.md) against primary authority. Creating a standards framework cannot establish eligibility.
 
-## Transition from version 1.0.0
+## Decision record for consultation
 
-1. Retain the original dated profile and peer letter. Identify the edition in use for each review.
-2. Map the existing portfolio to the [decision record](instruments/decision-record.md). Reuse evidence only when the task, conditions and scoring rule support the current claim. Mark missing elements Unknown.
-3. Agree on any new observations, coverage floors and targets before collecting results. Use the [review cycle](briefs/review-cycle.md) to schedule follow-up.
-4. Apply the [decision rules](handbook/review-protocol.md) and [appeal procedure](handbook/due-process.md). Record the new finding separately from the maturity profile. State its scope, limitations and expiry.
+For each issue log the affected clause, proposed edit, evidence, burden, potential consequences and response. Invite learner, faculty, practitioner and public input. Record the first public notice and actual closing date, allowing at least one month. Preserve the steward vote and rationale before releasing version 3.0.0. Agency adoption is a separate act.
 
-## Interpreting results
-
-The [Rivergate example](examples/rivergate-record.md) uses one delayed exercise for retention and transfer. A weak response could reflect forgetting, difficulty with the new situation or both. To distinguish them, use separate matched tasks and vary their order. A single observation cannot supply two independent confirmations.
-
-Raw agreement on 14 criteria helps identify scoring difficulties. Examine the original ratings and any disagreements about serious risks even when the overall agreement is high. Preserve records of remedies and independently verify their effect.
-
-The [accreditation crosswalk](briefs/accreditor-brief.md) illustrates where evidence may be useful. Each agency decides its relevance under the criteria for the applicable cycle. The [sources](standards/13-sources.md) explain the research behind the approach.
+For discussion, repeat the Rivergate case with all six correction misses among delayed successes. Then rehearse an adverse agency decision and independent appeal. Confirm the deadlines, authority, record and student protections. Report only synthetic or de-identified lessons.

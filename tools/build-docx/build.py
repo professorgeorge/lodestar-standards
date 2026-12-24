@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DRAFT = (ROOT / "DRAFT").exists()
 VERSION = (ROOT / ("DRAFT" if DRAFT else "VERSION")).read_text().strip()
-EDITION = ("Consultation draft " if DRAFT else "Version ") + VERSION
+EDITION = ("Adoption proposal " if DRAFT else "Version ") + VERSION
 
 
 def chapters():

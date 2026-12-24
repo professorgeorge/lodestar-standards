@@ -6,10 +6,20 @@ policy in [VERSIONING.md](VERSIONING.md).
 
 ## [Unreleased]
 
+### Third Edition proposal (3.0.0-draft.1)
+
+- Introduce five layers, mandatory evidence, linked M9 attainment and independent replication.
+- Clarify maturity stages, dispute materiality and suspended findings.
+- Add technology tests, agency review domains A1 to A10, recognition planning and external assurance.
+- Add an agency manual, working registers, new calibration cases and expanded interactive case.
+- Regenerate the guide, leadership brief, forms, Word and PDF copies and offline kit.
+
+See the [transition and consultation record](REVIEW.md).
+
 ## [2.0.0] — 2026-12-24
 
 The Second Edition changes the Lodestar Test and the evidence required of programs.
-Use the [transition guide](REVIEW.md) when moving from the Founding Edition.
+Use the [Second Edition transition guide](https://github.com/professorgeorge/lodestar-standards/blob/v2.0.0/REVIEW.md) when moving from the Founding Edition.
 Previous stage descriptions do not establish a finding under version 2.0.0.
 
 ### Changed

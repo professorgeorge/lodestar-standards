@@ -3,8 +3,8 @@ id: accreditor-brief
 type: brief
 title: "Using Lodestar in accreditation review"
 audience: institutional and programmatic accreditors
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -24,6 +24,6 @@ One record links a claim to a task, the functions available to learners, indepen
 | [Distance Education Accrediting Commission](https://www.deac.org/wp-content/uploads/2025/02/Part-Three-Accreditation-Standards-1.pdf), Part Three, IV.A and IV.B, p. 96 | 1A, 2A and 5B. Inspect measurable outcomes, observed achievement, access and missing cases. | Other student outcomes, completion, post-completion measures and the institution's broader record. |
 | [ABET computing criteria](https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-computing-programs-2026-2027/), 2026–27 baccalaureate General Criteria 3 and 4 | Map the local task to a relevant student outcome. Use 1A, 3B and 7A to follow an evaluation into improvement. | All required outcomes, applicable program criteria and the rest of the degree. Rivergate's fictional certificate falls outside this example. |
 
-This crosswalk illustrates possible uses of evidence. It implies no agency endorsement. Each agency determines relevance and sufficiency under the criteria for its review cycle. Lodestar does not evaluate institutional finances, mission fulfillment, broad faculty capacity, legal compliance or the full curriculum.
+This crosswalk illustrates possible uses of evidence. It implies no agency endorsement. Each agency determines relevance and sufficiency under the criteria for its review cycle. A learning review covers one claim. The companion agency manual adds separate tests of institutional quality and capacity.
 
 **Question for the review team.** Which conclusion can you now substantiate, and what further evidence would you need before extending it to a whole program?

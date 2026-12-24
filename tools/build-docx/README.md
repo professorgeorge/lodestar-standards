@@ -10,7 +10,7 @@ python tools/check.py
 node --test tools/rivergate.test.js
 ```
 
-Each build flag can be used alone. Pass an existing destination directory to the builder. The optional Bash wrapper still accepts a filename relative to this folder, for example `bash build.sh MyGuide.docx`. The extraction step creates separate Word copies of the leadership briefs and review forms in the output folder.
+Each build flag can be used alone. Pass an existing destination directory to the builder. The optional Bash wrapper still accepts a filename relative to this folder, for example `bash build.sh MyGuide.docx`. The extraction step creates separate Word copies of the leadership briefs, agency operations and records, and review forms in the output folder.
 
 ## Sources and versions
 
@@ -22,9 +22,9 @@ Each build flag can be used alone. Pass an existing destination directory to the
 
 Open the generated Word file and update all fields after pagination (Ctrl+A, F9 in Word for Windows). Check the contents and the last lines of tables. Export to PDF with heading bookmarks and document tags. Print layouts may vary with available fonts and renderer. Only distribute the generated edition. The style reference is for the build.
 
-For the offline site, retain the relative locations of `index.html`, `reader.html` and `tools/rivergate.js`. Only external source and repository links require a connection.
+For the offline site, retain the relative locations of `index.html`, `reader.html`, `board.html` and `tools/rivergate.js`. Only external source and repository links require a connection.
 
-For a release, update the fields in all three Word documents and export each
+For a proposal or release, update the fields in all four Word documents and export each
 to `output/pdf/` under its matching filename. After visual inspection run
 `python tools/build-docx/package.py` to populate `downloads/` and create the
 offline ZIP. Include the publication copies and the generated reader in the

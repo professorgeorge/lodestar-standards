@@ -1,5 +1,6 @@
 # Paths are relative to the repository root. The reader uses the group labels.
 # Leadership briefs
+briefs/system-map.md
 briefs/executive-brief.md
 briefs/accreditor-brief.md
 briefs/review-cycle.md
@@ -18,13 +19,44 @@ standards/09-living-practice.md
 # Measurement and review
 standards/10-outcome-measures.md
 standards/11-engagement-process.md
+handbook/evidence-matrix.md
+handbook/validity.md
+handbook/reliability.md
+handbook/joint-attainment.md
+handbook/participation.md
 handbook/reviewers-handbook.md
 handbook/review-protocol.md
 handbook/evidence-rules.md
 handbook/due-process.md
 handbook/program-review.md
+# Technology protocols
+handbook/technology.md
+handbook/agent-control.md
+handbook/change-control.md
+# Agency operations
+agency/mandate.md
+agency/charter.md
+agency/independence.md
+agency/agency-standards.md
+agency/agency-safeguards.md
+agency/outcomes.md
+agency/visit.md
+agency/agency-decisions.md
+agency/appeals.md
+agency/complaints.md
+agency/monitoring.md
+agency/assurance.md
+agency/recognition.md
+agency/recognition-map.md
+agency/adoption.md
+# Agency records
+agency/application.md
+agency/case-file.md
+agency/public-record.md
 # Forms
 instruments/self-assessment.md
+instruments/measurement-plan.md
+instruments/technology-log.md
 instruments/evidence-register.md
 instruments/decision-record.md
 instruments/learner-notice.md
@@ -33,6 +65,8 @@ examples/worked-example-rivergate.md
 examples/rivergate-record.md
 examples/rivergate-finding.md
 examples/calibration.md
+examples/assurance-cases.md
 # Research and sources
 standards/12-the-opportunity.md
 standards/13-sources.md
+standards/14-methods.md

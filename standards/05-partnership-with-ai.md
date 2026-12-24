@@ -4,8 +4,8 @@ type: standard
 title: "Productive Partnership with AI"
 number: 3
 principle: "Learners know when to delegate and how to check the result."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -18,7 +18,7 @@ A student who rejects every suggestion can look discerning on a test filled with
 ## What a program shows
 
 - **3A. Assess reliance.** Give every learner comparable opportunities to accept useful help and decline inappropriate help. Score choices and reasons against an expert key. Set a target for each type so that success on one cannot conceal failure on the other.
-- **3B. Assess correction.** Introduce a plausible consequential error in a controlled exercise. The learner identifies it, checks an independent source, and corrects or escalates it before acting. Record critical misses separately. Meet the declared performance and critical-error rules.
+- **3B. Assess correction.** Introduce a plausible consequential error in a controlled exercise. The learner identifies it, checks an independent source, and corrects or escalates it before acting. Record critical misses separately. Meet performance and critical-error rules. For tools that can act, require a scored demonstration under the agent protocol.
 
 ## Evidence to inspect
 

@@ -2,8 +2,8 @@
 id: sources
 type: part
 title: "Evidence and sources"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -24,6 +24,6 @@ last_updated: 2026-12-24
 
 ## How to interpret the evidence
 
-The research informs the choice of observations. The seven standards and decision rules are the Lodestar Collaborative's own. The crosswalk implies no endorsement by the organizations cited. Rivergate is fictional. Its thresholds and the staffing allocation in the review cycle are examples. Institutions document the local basis for their targets and resources.
+The research informs the choice of observations. The seven standards, agency model and decision rules are the Lodestar Collaborative's own. The crosswalk implies no endorsement by the organizations cited. Rivergate is fictional. Its thresholds and the staffing allocation in the review cycle are examples. Institutions document the local basis for their targets and resources.
 
 The Lodestar Collaborative, convened by Dr. Babu George. Content is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the Collaborative and identify adaptations.

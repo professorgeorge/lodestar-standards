@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Lodestar Standards for Digital Learning Quality | Second Edition</title>
-<meta name="description" content="The Second Edition of the Lodestar Standards helps universities and accreditors evaluate independent judgment, responsible AI use and lasting learning. Read the standards or download the review kit.">
+<title>Lodestar Standards | Third Edition proposal</title>
+<meta name="description" content="Examine graduate judgment, test AI delegation and prepare independent agency reviews. Explore five layers of evidence, a worked case and editable materials.">
 <style>
 :root{--night:#102640;--ink:#152c43;--gold:#ecc789;--teal:#00645e;--muted:#475d69;--line:#cbd4d0;--cream:#faf8f3;--sans:'Segoe UI',system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -85,6 +85,17 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
  table{font-size:.84rem}.actions{gap:1.3rem}.steps{margin:1.7rem 0}
 }
 @media print{header,.plate,.actions,form,footer{display:none}*{color:#111!important;background:white!important}section{padding:1rem 0!important}h1{font-size:28pt}h2{font-size:20pt}.hero .wrap,.split,.steps{display:block;padding-block:0}a{break-inside:avoid}}
+#rivergate table{table-layout:fixed}
+#rivergate td{overflow-wrap:anywhere}
+#rivergate th,#rivergate td{padding:.7rem .16rem}
+#rivergate th:first-child{width:23%}
+#agency{border-top:1px solid var(--line)}
+#agency h2,#review h2{max-width:15ch}
+#review .index a{align-items:center}
+#review .index b{font-weight:400;font-size:1.16rem}
+#review .index small{display:block;color:var(--muted);font:400 .92rem/1.45 var(--sans);margin-top:.3rem}
+#agency .small,#downloads .small{line-height:1.66}
+@media(max-width:480px){#rivergate table{font-size:.76rem}#rivergate th:first-child{width:25%}#rivergate th{font-weight:400}}
 </style>
 <script defer src="tools/rivergate.js"></script>
 </head>
@@ -95,14 +106,14 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 </svg>
 <header><div class="wrap">
 <a class="brand" href="#main"><svg aria-hidden="true"><use href="#star"/></svg>Lodestar Standards</a>
-<nav aria-label="Main"><a href="#test">The test</a><a href="#standards">Standards</a><a href="#rivergate">Try a case</a><a href="#downloads">Downloads</a><a href="reader.html">Full guide ↗</a></nav>
+<nav aria-label="Main"><a href="#review">Five layers</a><a href="#agency">Agency</a><a href="#standards">Standards</a><a href="#rivergate">Try a case</a><a href="#downloads">Downloads</a><a href="reader.html">Full guide ↗</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
 <div>
-<p class="tag">Second Edition &nbsp; / &nbsp; Version 2.0.0</p>
-<h1>What can graduates do <em>when AI steps back?</em></h1>
-<p class="intro">The Lodestar Standards for Digital Learning Quality help universities and accreditors evaluate what learners can do independently, how they judge AI advice and what they can still do weeks later.</p>
+<p class="tag">Third Edition proposal &nbsp; / &nbsp; 3.0.0-draft.1</p>
+<h1>What must graduates <em>still decide?</em></h1>
+<p class="intro">The Lodestar Standards for Digital Learning Quality help universities show who can judge, delegate and stop an AI system. They also ask how an accreditor can prove its own decisions are sound.</p>
 <div class="actions"><a class="btn" href="reader.html#executive-brief">Read the leadership brief</a><a href="#downloads">Get the review kit ↓</a></div>
 </div>
 <svg class="plate" viewBox="0 0 460 460" aria-hidden="true" fill="none">
@@ -123,12 +134,15 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 </svg>
 </div></section>
 <section id="review"><div class="wrap split">
-<div><p class="tag">Using the standards</p><h2>Start with a promise to students</h2><p>Choose one outcome your credential promises. The 12-week review cycle shows how faculty, learners and independent peers can examine the evidence together.</p></div>
-<div class="link-list">
-<a href="reader.html#accreditor-brief">For accreditors &nbsp; / &nbsp; Compare existing criteria</a>
-<a href="reader.html#review-cycle">For universities &nbsp; / &nbsp; Plan time and resources</a>
-<a href="reader.html#reviewers-handbook">For peers &nbsp; / &nbsp; Select and test the evidence</a>
-<a href="reader.html#learner-notice">For learners &nbsp; / &nbsp; Understand choices and rights</a>
+<div><p class="tag">The five layers</p><h2>From a student’s decision to an agency’s judgment</h2>
+<p>Start with one promise to students. Follow the evidence through a review, then check whether another team reaches the same conclusion.</p>
+<p class="small"><a href="reader.html#system-map">Explore the five layers</a> &nbsp; / &nbsp; <a href="reader.html#review-cycle">Plan a university review</a></p></div>
+<div class="index">
+<a href="reader.html#first-principles"><span>01</span><b>Educational principles<small>Define the judgment a graduate must own.</small></b></a>
+<a href="reader.html#evidence-matrix"><span>02</span><b>Measurable standards<small>Inspect the required evidence for all 14 criteria.</small></b></a>
+<a href="reader.html#validity"><span>03</span><b>Assessment science<small>Test validity, repeatability and joint attainment.</small></b></a>
+<a href="reader.html#technology"><span>04</span><b>Technology protocols<small>Check permissions, interruption and recovery.</small></b></a>
+<a href="reader.html#assurance"><span>05</span><b>Independent assurance<small>Audit decisions and disclose errors and remedies.</small></b></a>
 </div></div></section>
 <section id="test" class="strip"><div class="wrap">
 <p class="tag">The Lodestar Test</p><h2>Who made the critical decision?</h2>
@@ -142,7 +156,7 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 </div></section>
 <section id="standards"><div class="wrap split">
 <div><p class="tag">The framework</p><h2>Seven standards for peer review</h2><p>Each standard names two criteria and the evidence to inspect. Peers describe the maturity of each practice separately from their finding on the learner outcome.</p>
-<p class="small"><a href="reader.html#outcome-measures">Eight measures</a> &nbsp; / &nbsp; <a href="reader.html#review-protocol">Decision rules</a></p></div>
+<p class="small"><a href="reader.html#outcome-measures">Nine measures</a> &nbsp; / &nbsp; <a href="reader.html#review-protocol">Decision rules</a></p></div>
 <div class="index">
 <a href="reader.html#durable-capability"><span>01</span>Durable Capability</a>
 <a href="reader.html#integrity-by-design"><span>02</span>Integrity by Design</a>
@@ -154,37 +168,58 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 </div></div></section>
 <section id="rivergate" class="dark"><div class="wrap">
 <p class="tag">Fictional case &nbsp; / &nbsp; Rivergate State</p>
-<h2>Is 80% enough to support the claim?</h2>
-<p>Of 36 learners who first met the standard, 30 returned and 24 retained the skill. Six results are missing. Rivergate requires 75% of eligible learners to meet each target and at least 90% to take part. These thresholds apply only to this exercise.</p>
+<h2>Did the same learners meet the whole promise?</h2>
+<p>Of 36 initial successes, 30 returned and 24 passed the delayed task. Rivergate sets a 75% target for each delayed measure. It also requires 65% of the full cohort to meet every essential step together. Each measure needs 90% coverage. These are fictional thresholds.</p>
 <form id="case" hidden>
 <fieldset aria-label="Change the follow-up results">
 <label for="returns">How many of the six return? <output id="n" for="returns">0</output></label>
 <input id="returns" type="range" min="0" max="6" value="0">
 <label for="successes">How many of them meet the rubric? <output id="k" for="successes">0</output></label>
 <input id="successes" type="range" min="0" max="0" value="0">
+<label for="misses">Of the original 24 successes, how many missed the AI correction? <output id="miss" for="misses">1</output></label>
+<input id="misses" type="range" min="0" max="6" value="1">
 <label class="check"><input type="checkbox" id="hold">An automated flag blocks a learner’s progression without human review.</label>
 <button type="reset">Reset case</button>
 </fieldset>
 <div>
-<table aria-label="Results for retention and transfer">
-<thead><tr><th scope="col">Measure</th><th scope="col">Retention</th><th scope="col">Transfer</th></tr></thead>
+<table aria-label="Retention, transfer and joint attainment">
+<thead><tr><th scope="col">Measure</th><th scope="col">Retention</th><th scope="col">Transfer</th><th scope="col">Joint</th></tr></thead>
 <tbody>
-<tr><th scope="row">Eligible</th><td>36</td><td>40</td></tr>
-<tr><th scope="row">Observed</th><td id="retention-count"></td><td id="transfer-count"></td></tr>
-<tr><th scope="row">Coverage</th><td id="retention-coverage"></td><td id="transfer-coverage"></td></tr>
-<tr><th scope="row">Cohort range</th><td id="retention-bounds"></td><td id="transfer-bounds"></td></tr>
-</tbody></table>
+<tr><th scope="row">Eligible</th><td>36</td><td>40</td><td>40</td></tr>
+<tr><th scope="row">Successes</th><td id="retention-count"></td><td id="transfer-count"></td><td id="joint-count"></td></tr>
+<tr><th scope="row">Coverage</th><td id="retention-coverage"></td><td id="transfer-coverage"></td><td id="joint-coverage"></td></tr>
+<tr><th scope="row">Range</th><td id="retention-bounds"></td><td id="transfer-bounds"></td><td id="joint-bounds"></td></tr>
+<tr><th scope="row">Rating</th><td id="retention-rating"></td><td id="transfer-rating"></td><td id="joint-rating"></td></tr></tbody></table>
 <div aria-live="polite" aria-atomic="true"><h3 id="finding"></h3><p id="reason"></p></div>
 </div></form>
-<p class="small">Transfer includes four other learners, three of whom met the later standard. The range shows what is possible if none or all of the missing learners succeed. Assume all other criteria are met. <a href="reader.html#rivergate-finding">Read the peer finding ↗</a></p>
+<p class="small">Set the first two sliders to three. Move the third from zero to six. The delayed rates stay fixed while joint attainment changes. All six absentees passed the other steps. Six of the 40 missed correction in total. Assume all other criteria hold. <a href="reader.html#rivergate-finding">Read the peer finding ↗</a></p>
 </div></section>
+<section id="agency"><div class="wrap split">
+<div><p class="tag">For organizing boards</p><h2>Preparing an accreditation agency</h2><p>The operating model covers ten areas of institutional and program quality, from achievement to financial capacity. It includes site visits, independent decisions and appeals.</p>
+<p class="small">This proposal is open for adoption review. Lodestar does not accept accreditation applications or confer status. Organizational authority and external recognition require separate decisions.</p>
+<p class="small"><a href="downloads/Lodestar-Agency.pdf">Read the agency manual (PDF)</a></p></div>
+<div class="link-list">
+<a href="board.html">Build a board evidence register</a>
+<a href="reader.html#mandate">Choose the legal scope and route</a>
+<a href="reader.html#recognition">Compare U.S. recognition pathways</a>
+<a href="reader.html#recognition-map">Assign recognition evidence to owners</a>
+<a href="reader.html#agency-standards">Inspect the ten agency domains</a>
+<a href="reader.html#adoption">Prepare a board decision</a>
+<a href="reader.html#assurance-cases">Rehearse a contested case</a>
+<a href="reader.html#public-record">Plan the public record</a>
+</div></div></section>
 <section id="downloads" class="strip"><div class="wrap split">
-<div><p class="tag">Second Edition &nbsp; / &nbsp; December 2026</p><h2>Download the review kit</h2>
-<p>The complete kit includes the handbook, leadership brief and review forms in PDF and Word, plus an offline copy of the website and Rivergate case.</p>
-<p class="small"><a href="downloads/Lodestar-Review-Kit.zip" download>Download the complete kit (ZIP)</a></p></div>
+<div><p class="tag">Third Edition proposal &nbsp; / &nbsp; December 2026</p><h2>Download the review kit</h2>
+<p>The kit includes the full handbook, leadership brief, agency manual and university forms in PDF and Word. Extract the ZIP and open index.html to use the guide and exercise offline.</p>
+<p class="small"><a href="downloads/Lodestar-Review-Kit.zip" download>Download the complete kit (ZIP)</a></p>
+<p class="small">For existing reviews, use the <a href="https://github.com/professorgeorge/lodestar-standards/releases/tag/v2.0.0">published Second Edition</a>. <a href="https://github.com/professorgeorge/lodestar-standards/issues/new">Comment on the proposal</a> without including personal information.</p></div>
 <div class="link-list">
 <a href="downloads/Lodestar-Standards.pdf">Standards and handbook (PDF)</a>
+<a href="downloads/Lodestar-Standards.docx">Editable handbook (Word)</a>
 <a href="downloads/Lodestar-Brief.pdf">Leadership brief (PDF)</a>
+<a href="downloads/Lodestar-Brief.docx">Leadership brief (Word)</a>
+<a href="downloads/Lodestar-Agency.pdf">Agency manual and records (PDF)</a>
+<a href="downloads/Lodestar-Agency.docx">Agency manual and records (Word)</a>
 <a href="downloads/Lodestar-Review-Forms.docx" download>Editable review forms (Word)</a>
 <a href="downloads/Lodestar-Review-Forms.pdf">Printable review forms (PDF)</a>
 </div></div></section>
@@ -192,13 +227,15 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 <div><p class="tag">Field materials</p><h2>Bring the evidence to the table</h2><p>Record the scope first. Use the same evidence rules when results disappoint. Keep identifiable work in the institution’s protected records.</p></div>
 <div class="link-list">
 <a href="reader.html#self-assessment">Program self-assessment</a>
+<a href="reader.html#measurement-plan">Measurement plan and joint record</a>
 <a href="reader.html#evidence-register">Evidence register</a>
+<a href="reader.html#technology-log">Technology test and incident log</a>
 <a href="reader.html#decision-record">Peer decision record</a>
 <a href="reader.html#due-process">Response and appeal</a>
 <a href="reader.html#program-review">Program-wide coverage</a>
 <a href="reader.html#sources">Research and sources</a>
 </div></div></section>
 </main>
-<footer><div class="wrap end"><div><p>The Lodestar Collaborative, convened by Dr. Babu George</p><p>Second Edition, version 2.0.0. Lodestar reviews confer no accreditation or certification.</p></div><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><a href="https://github.com/professorgeorge/lodestar-standards">Project repository ↗</a></div></footer>
+<footer><div class="wrap end"><div><p>The Lodestar Collaborative, convened by Dr. Babu George</p><p>Proposal 3.0.0-draft.1. Lodestar confers no accreditation or certification.</p></div><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><a href="https://github.com/professorgeorge/lodestar-standards">Project repository ↗</a></div></footer>
 </body>
 </html>

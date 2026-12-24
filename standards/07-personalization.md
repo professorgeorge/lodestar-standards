@@ -4,8 +4,8 @@ type: standard
 title: "Personalization in the Service of Learning"
 number: 5
 principle: "Different learning paths must preserve access to the same standard."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 

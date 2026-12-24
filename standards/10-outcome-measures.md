@@ -1,13 +1,13 @@
 ---
 id: outcome-measures
 type: part
-title: "Eight measures for review"
-status: active
-version: 2.0.0
+title: "Nine measures for review"
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
-# Eight measures for review
+# Nine measures for review
 
 Record the cohort, dates, outcome, permitted functions and scoring rule with every result. Count each learner once per specified checkpoint unless the unit below is a task. Fix the attempt rule before testing. Give counts beside percentages, including eligible, observed, missing and excluded with reasons. Report zero denominators as **unobserved**.
 
@@ -21,5 +21,4 @@ Record the cohort, dates, outcome, permitted functions and scoring rule with eve
 | **M6. Belonging and being known** | Report favorable valid responses over valid responses for each item, and response coverage over invitees. Give wording, scale and cut point. Check against accounts from learners and service records. |
 | **M7. Equity of outcomes** | For each relevant measure, subtract the prespecified comparison group's rate from the focal group's rate in percentage points. Show both denominators, access and missingness. Suppress unsafe cells and recoverable complements. |
 | **M8. Integrity coverage** | Count consequential tasks with verified reasoning and an accessible equivalent divided by all consequential tasks in scope. Inspect each uncovered task. A high average cannot excuse one uncovered decision. |
-
-Use the same task definitions over time. Record changes to the tool or assessment. Report speed only alongside retention. Completion and persistence remain useful context.
+| **M9. Joint attainment** | Count confirmed passes on every required part among all eligible learners. Apply the joint protocol with its own target, resolved coverage floor and missing-case bounds. |

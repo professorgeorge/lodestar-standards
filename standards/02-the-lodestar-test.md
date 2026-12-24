@@ -2,14 +2,14 @@
 id: lodestar-test
 type: part
 title: "The Lodestar Test"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
 # The Lodestar Test
 
-> What can the learner still decide, explain and do when AI no longer supplies the part of the work the credential promises they can perform?
+> What can graduates independently judge, responsibly delegate, verify and safely stop as the intelligence available to them changes?
 
 Write down the judgment before deciding which functions to withhold. Keep screen readers, communication aids, reference materials, safety systems and other supports needed for fair, authentic performance. When a support and the tested function overlap, design an equivalent task with the learner and the accessibility team.
 
@@ -27,4 +27,4 @@ For an analyst using an automated forecast, removing the forecasting system woul
 
 In a writing course, a student might defend why a source supports a contested point, check a generated paraphrase against the original and later rework the argument for a skeptical audience. Fluency in a live interview need never become a hidden writing criterion.
 
-Score the observations separately. If supported work is strong and independent work is weak, teach and retest the critical step. If the pattern reverses, examine verification and delegation. Without the delayed observation, leave the durability claim open.
+Score each observation, then check which learners demonstrated the full combination. If supported work is strong and independent work is weak, teach and retest the critical step. If the pattern reverses, examine verification and delegation. Without the delayed observation, leave the durability claim open.

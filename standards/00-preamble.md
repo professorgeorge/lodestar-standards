@@ -2,8 +2,8 @@
 id: preamble
 type: part
 title: "What does a credential promise?"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -23,6 +23,6 @@ Lodestar gives review teams a method for examining one claim inside that work. F
 
 Here, **synthetic intelligence** includes systems that generate content, recommend paths or act on a user's behalf. The review follows the function wherever it appears, including in ordinary software. A program can participate without buying or deploying AI.
 
-The unit of review is one named outcome in a specified program, cohort, location and mode of delivery. Use it in online, hybrid or campus learning. Repeat for each claim you wish to make. One favorable finding cannot establish program-wide quality.
+The unit of a learning review is one named outcome in a specified program, cohort, location and mode of delivery. Use it in online, hybrid or campus learning. Repeat for each claim you wish to make. One favorable finding cannot establish program-wide quality.
 
-The Second Edition applies to institutional self-assessment, independent peer review and the preparation of evidence for accreditation. The Lodestar Collaborative grants no accreditation or certification. Institutions retain responsibility for academic decisions. Accreditors determine how this evidence informs their procedures.
+The proposed Third Edition adds an agency operating model. It requires formal adoption by a qualified governing body before use for accreditation. The Lodestar Collaborative grants no accreditation or certification. Institutions retain responsibility for academic decisions. Accreditors determine how this evidence informs their procedures.

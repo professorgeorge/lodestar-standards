@@ -2,8 +2,8 @@
 id: program-review
 type: handbook
 title: "From one outcome to a program review"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -26,8 +26,8 @@ Use one row per outcome and route. Record the owner, level, evidence source, coh
 
 ## Report coverage without a composite score
 
-Show current Supported rows over all promised rows, alongside counts of holds, shortfalls, unknowns, expired and unreviewed rows. Count each row once. Show holds first. Preserve links to the underlying findings and any exclusions. Release only safe aggregates.
+Divide current Supported rows by all promised rows. Count each once using first match. Apply Hold, Expired, Suspended, Improvement required, Insufficient evidence, Supported, then Unreviewed. Keep historical flags. A suspended row cannot count as Supported. Preserve links to the underlying findings and any exclusions. Release only safe aggregates.
 
 For example, a degree with five outcomes in two modes has ten rows. Six current Supported rows, one unresolved shortfall and three unreviewed rows justify six scoped statements. They cannot support a claim covering the whole degree.
 
-The academic committee reviews gaps each term and assigns resources for remedies. An accreditor may inspect this record alongside its own evidence on institutional quality and retains sole authority over its formal action.
+The academic committee reviews gaps each term and assigns resources for remedies. Formal action requires a separate review of the full scope.

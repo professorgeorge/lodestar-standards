@@ -2,14 +2,14 @@
 id: evidence-register
 type: instrument
 title: "Evidence register"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
 # Evidence register
 
-Copy this record for each measure, service rule or qualitative test. Complete the first section before observing outcomes. Record M1 through M8, scorer agreement and the remaining criteria. Link records to the decision sheet by ID.
+Copy this record for each measure, service rule or qualitative test. Complete the first section before observing outcomes. Record M1 through M9, scorer agreement and the remaining criteria. Link records to the decision sheet by ID.
 
 ## Before collection
 

@@ -2,21 +2,21 @@
 id: self-assessment
 type: instrument
 title: "Program self-assessment"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
 # Program self-assessment
 
-Complete before collecting results. Replace bracketed prompts locally. Keep sensitive material in the institutional record. Use coded evidence references on all copies. Record changes by date and preserve the signed original.
+Sign scope before collection. Complete the profile after review. Replace bracketed prompts locally. Keep sensitive material in the institutional record. Use coded evidence references on all copies. Record changes by date and preserve the signed original.
 
 ## Scope agreement
 
 | Field | Program entry |
 |---|---|
 | Claim and limits | [Outcome, critical judgment, credential level, what this review excludes] |
-| Coverage | [Program, sites, modes, cohort dates, eligible roster count, exclusions and reasons] |
+| Coverage | [Program, sites, modes, cohort dates, eligible roster count and essential M9 components, exclusions and reasons] |
 | Conditions | [Which functions are allowed, withheld or simulated, tool version and equivalent access route] |
 | People and authority | [Faculty lead, learner partner, chair, peers, appeal officer, data steward and escalation contact] |
 | Record controls | [Notice, authorization, storage, access, retention, deletion, suppression rule and complaints route] |

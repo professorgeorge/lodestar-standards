@@ -3,8 +3,8 @@ id: executive-brief
 type: brief
 title: "What can a graduate demonstrate?"
 audience: provosts and academic leaders
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-24
 
 Two graduates submit accurate sales forecasts. One checked the transaction register and removed a duplicate. The other accepted the first answer an AI system supplied. Which graduate would you trust to revise the forecast when the data change?
 
-The Lodestar Standards help academic leaders answer that question with evidence from their own programs. The Second Edition sets out seven standards, 14 criteria and eight measures for reviewing student learning in the age of synthetic intelligence.
+The Lodestar Standards help academic leaders answer that question with evidence from their own programs. The proposed Third Edition sets out seven standards, 14 criteria and nine measures for reviewing student learning in the age of synthetic intelligence.
 
 ## The decision for academic leaders
 
@@ -22,7 +22,7 @@ Faculty observe the judgment under three conditions. The learner first demonstra
 
 ## What the finding tells you
 
-In the fictional Rivergate case, 24 of 30 returning learners retained the skill. That is 80% of those who returned. Six other learners were eligible. Across all 36, the result could be as low as 66.7% or as high as 83.3%. Rivergate set a target of 75% before collection. The evidence leaves the claim open.
+In the fictional Rivergate case, 24 of 30 returning learners retained the skill. That is 80% of those who returned. Six other learners were eligible. Across all 36, the result could be as low as 66.7% or as high as 83.3%. Rivergate set a target of 75% before collection. The evidence leaves the claim open. Even if separate targets pass, check which learners also verified the AI advice.
 
 The program offers an evening assessment to the six missing learners. The chair sets a date to examine the additional results. The record shows leaders exactly what they can say now and what evidence would change the decision.
 

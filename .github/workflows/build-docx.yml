@@ -62,6 +62,6 @@ jobs:
           body: |
             [Read the standards](https://professorgeorge.github.io/lodestar-standards/reader.html) or [try the Rivergate case](https://professorgeorge.github.io/lodestar-standards/#rivergate).
 
-            The review kit includes the full handbook, leadership brief, editable forms and an offline version of the website. See the [changelog](https://github.com/professorgeorge/lodestar-standards/blob/${{ github.ref_name }}/CHANGELOG.md) for details of this edition.
+            The review kit includes the full handbook, leadership brief, agency manual, editable forms, board worksheet and an offline version of the website. See the [changelog](https://github.com/professorgeorge/lodestar-standards/blob/${{ github.ref_name }}/CHANGELOG.md) for details of this edition.
           files: Lodestar-*
           fail_on_unmatched_files: true

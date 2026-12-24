@@ -4,8 +4,8 @@ type: standard
 title: "Durable Capability"
 number: 1
 principle: "Learners retain the judgment their credential promises."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -18,7 +18,7 @@ A correct answer today may reflect a good prompt, a familiar example or genuine 
 ## What a program shows
 
 - **1A. Define and test the independent step.** Faculty map the outcome to a decision the learner must make. They specify permitted functions, the rubric, critical errors, the cohort target and minimum participation before assessment. Direct performance meets both the learning target and the evidence rules in the review protocol.
-- **1B. Test retention and transfer.** Faculty set and justify an interval, change a material feature of the task and score the same underlying capability again. Show linked results, a check on comparable difficulty, coverage and the effect of missing observations. Both retention and transfer meet their declared targets.
+- **1B. Test retention and transfer.** Faculty set and justify an interval, change a material feature of the task and score the same underlying capability again. Show linked results, a check on comparable difficulty, coverage and the effect of missing observations. Both meet their targets. Require joint attainment at the declared M9 rate. A shared task supports a claim of delayed transfer only.
 
 ## Evidence to inspect
 
@@ -28,4 +28,4 @@ Compare the original prompt with the delayed task. Ask a second faculty member t
 
 **Review question.** What would you still be willing to say about this cohort if everyone missing at follow-up had struggled?
 
-**Measures.** M1 independent performance, M2 durability and M3 transfer. Show M7 alongside each where disclosure is safe.
+**Measures.** M1 independent performance, M2 durability, M3 transfer and M9 joint attainment. Show M7 alongside each where disclosure is safe.

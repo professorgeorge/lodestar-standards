@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lodestar | Organizing board worksheet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142941;background:#faf8f3;font:1rem/1.55 system-ui,sans-serif}
+main,.head{max-width:1120px;margin:auto;padding:1.2rem 5%}header{background:#102640;color:white}
+.head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.9rem}
+a{color:#00645e;text-underline-offset:3px}header a{color:#ecc789}
+h1,h2{font:normal clamp(2rem,5vw,3.5rem)/1.09 Georgia,serif;margin:1.4rem 0 .7rem}h2{font-size:1.65rem}
+p{max-width:78ch}button,select{background:#fff;font:inherit;color:#142941;border:1px solid #647d80;padding:.5rem;border-radius:3px}
+button{cursor:pointer}input{width:1rem;height:1rem;accent-color:#00645e}
+#tools,.sum{padding:1rem 0;display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+#tools label{display:grid;gap:.2rem}button:first-of-type{background:#00645e;color:white}
+.sum{border-block:1px solid #cad7d5;font-weight:600;color:#00645e}
+article{display:grid;grid-template-columns:1fr 14rem;gap:1.4rem;align-items:center;border-bottom:1px solid #ccd6d3;padding:1.1rem 0;break-inside:avoid}
+article p{margin:.2rem 0}article select{width:100%}small{font-size:.86rem;color:#465d69}footer{margin-top:2rem}
+:focus-visible{outline:3px solid #be670a;outline-offset:4px}
+@media(max-width:720px){article{grid-template-columns:1fr;gap:.55rem}select{max-width:100%}}
+@media print{body{background:white;color:#111;font-size:10pt}#tools,header a{display:none}.head,main{padding:0}header{background:white;color:#111}h1{font-size:18pt}h2{break-after:avoid}article{padding:.5rem 0;grid-template-columns:1fr 12rem}select{border:0;appearance:none}a{color:inherit}footer{break-inside:avoid}}
+</style>
+<header><div class="head"><a href="index.html#agency">← Lodestar Standards</a><span>Adoption proposal 3.0.0-draft.1</span></div></header>
+<main>
+<h1>Organizing board worksheet</h1>
+<p>Choose the route under consideration. Record how far the supporting evidence has progressed, then save a working register for the team. Suggested owners can be reassigned in the exported file.</p>
+<p>Use “Independently checked” only when a second person has verified the evidence and recorded exceptions. These counts describe documentation. They cannot establish eligibility, legal compliance or recognition.</p>
+<div id="tools"><label>Planning route<select id="route"><option value="all">Both recognition routes</option><option value="ed">U.S. Department of Education</option><option value="chea">CHEA</option><option value="core">Agency formation only</option></select></label><button id="save">Save register (CSV)</button><button id="print">Print worksheet</button></div>
+<noscript>Use the <a href="reader.html#recognition-map">recognition map</a> and <a href="reader.html#public-record">evidence register</a>.</noscript>
+<div class="sum" role="status" id="summary"></div><div id="list"></div>
+<footer><p>Selections stay in this tab and clear when it reloads. Save a copy before leaving. Add evidence references, due dates, responsible people and gaps only in a protected workspace.</p>
+<p><a href="reader.html#recognition">Check source dates and eligibility</a> · <a href="downloads/Lodestar-Agency.docx">Agency manual and records</a></p></footer>
+</main>
+<script>
+const groups = [
+['core','Authority and scope',[
+['B1','Counsel','Verify incorporation, authority, scope, membership, jurisdiction and limits.','mandate'],
+['B2','Board secretary','Adopt the charter, appoint independent bodies and confirm public representation.','charter'],
+['B3','Ethics officer','Check conflicts, affiliations, recusals, alternate rosters and access controls.','independence'],
+['B4','Treasurer','Fund the three-year plan, examine reserves, set fees and test interruption of revenue.','independence']]],
+['core','Review operations',[
+['B5','Academic lead','Adopt all ten domains, evidence rules, comparability tests and learner protections.','agency-standards'],
+['B6','Measurement lead','Replicate decisions, test joint attainment and publish uncertainty and error limits.','reliability'],
+['B7','Technology lead','Test each modality, agent control, incident response and accessible fallback.','technology'],
+['B8','Operations lead','Approve secure application, self-study, public comment, visit and response processes.','visit'],
+['B9','Commission chair','Test votes, deficiency decisions, corrections, enforcement and case histories.','agency-decisions'],
+['B10','Appeals chair','Rehearse an independent hearing, representation and special financial review.','appeals'],
+['B11','Ombuds officer','Open accessible complaints channels and test notices, privacy and publication deadlines.','complaints'],
+['B12','Monitoring lead','Test change approvals, ongoing review, teach-out and record transfer.','monitoring'],
+['B13','External panel','Independently audit grant decisions and safety errors. Publish findings and verify closure.','assurance'],
+['B14','Governing board','Record consultation, legal sign-off, board vote, adoption and intake authority.','adoption']]],
+['ed','U.S. Department of Education',[
+['E1','Counsel','Identify the applicable rule, category, geography and qualifying federal reliance evidence.','recognition'],
+['E2','Secretary','Verify legal establishment, adopted procedures and at least one actual accreditation application under the revised route.','recognition'],
+['E3','Compliance lead','Index every applicable Subpart B paragraph, implemented policy, case evidence and unresolved deficiency.','recognition-map'],
+['E4','Authorized officer','Reconcile the scope, delivery exhibits, required statements, filing instructions and comment notice duties.','recognition-map']]],
+['chea','Council for Higher Education Accreditation',[
+['C1','Counsel','Verify legal authority, governing board and the degree-granting scope of entities accredited.','recognition'],
+['C2','Secretary','Publish board-approved mission, bylaws, policies, procedures and standards.','adoption'],
+['C3','Commission chair','Verify two actual qualifying accreditation decisions and protected supporting records.','recognition'],
+['C4','Recognition lead','Consult CHEA, confirm the pathway and map each applicable standard to operational evidence.','recognition']]]
+];
+const states=['Open','In preparation','Evidence on file','Independently checked'];
+const byId=id=>document.getElementById(id);
+const route=byId('route');
+const progress=new Map();
+function selected(){return groups.filter(([key])=>key==='core'||route.value==='all'||key===route.value)}
+function rows(){return selected().flatMap(g=>g[2])}
+function update(){
+ const items=rows();
+ const verified=items.filter(([id])=>progress.get(id)===3).length;
+ byId('summary').textContent=route.selectedOptions[0].text+' • '+verified+' of '+items.length+' independently checked • '+(items.length-verified)+' pending verification';
+}
+function draw(){
+ const list=byId('list');list.replaceChildren();
+ for(const [,group,items] of selected()){
+  const h=document.createElement('h2');h.textContent=group;list.append(h);
+  for(const [id,owner,action,ref] of items){
+   const row=document.createElement('article'),info=document.createElement('div');
+   const label=document.createElement('label');label.htmlFor=id;label.textContent=id+'  /  '+owner;
+   const detail=document.createElement('p');detail.textContent=action;
+   const a=document.createElement('a');a.href='reader.html#'+ref;a.textContent='Read guidance';a.setAttribute('aria-label',id+' guidance for '+owner);
+   info.append(label,detail,a);
+   const select=document.createElement('select');select.id=id;
+   states.forEach(s=>select.add(new Option(s)));
+   select.selectedIndex=progress.get(id)||0;
+   select.onchange=()=>{progress.set(id,select.selectedIndex);update()};
+   row.append(info,select);list.append(row);
+  }
+ }
+ update();
+}
+route.onchange=draw;
+byId('print').onclick=()=>window.print();
+byId('save').onclick=()=>{
+ const records=[['Version','Route','ID','Suggested owner','Evidence required','Status','Evidence ID','Assigned to','Due date','Gap or exception','Verified by','Verification date'],
+ ...rows().map(([id,owner,action])=>['3.0.0-draft.1',route.selectedOptions[0].text,id,owner,action,states[progress.get(id)||0],'','','','','',''])];
+ const csv=records.map(r=>r.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='Lodestar-board-'+route.value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+draw();
+</script>
+</html>

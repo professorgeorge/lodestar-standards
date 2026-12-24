@@ -39,11 +39,11 @@ def format_book(source, dest, edition, items):
     section.header_distance = section.footer_distance = Inches(.49)
     section.different_first_page_header_footer = True
     styles = doc.styles
-    font(styles["Normal"], "Georgia", 11.5, NAVY)
+    font(styles["Normal"], "Georgia", 11, NAVY)
     for name in ("Normal", "Body Text", "First Paragraph", "Compact", "Block Text"):
         if name in styles:
             fmt = styles[name].paragraph_format
-            fmt.space_before, fmt.space_after, fmt.line_spacing = Pt(0), Pt(7), 1.12
+            fmt.space_before, fmt.space_after, fmt.line_spacing = Pt(0), Pt(6), 1.09
     for name, size, color in (("Heading 1", 21, NAVY), ("Heading 2", 13, TEAL)):
         s = next(style for style in styles if style.name == name)
         font(s, "Arial", size, color)
@@ -53,13 +53,13 @@ def format_book(source, dest, edition, items):
     if "Hyperlink" in styles:
         styles["Hyperlink"].font.color.rgb = RGBColor.from_string(TEAL)
         styles["Hyperlink"].font.underline = True
-    for name, size, color in (("Book mark", 9, GOLD), ("Book contents", 10.5, NAVY),
+    for name, size, color in (("Book mark", 9, GOLD), ("Book contents", 10, NAVY),
                               ("Book cell", 10.5, NAVY), ("Book byline", 13, NAVY)):
         style = styles.add_style(name, WD_STYLE_TYPE.PARAGRAPH)
         style.base_style = styles["Normal"]
         font(style, "Arial", size, color)
         pf = style.paragraph_format
-        pf.space_before, pf.space_after, pf.line_spacing = Pt(0), Pt(3), 1.04
+        pf.space_before, pf.space_after, pf.line_spacing = Pt(0), Pt(2.5), 1.03
     styles["Book mark"].font.bold = True
     styles["Book contents"].paragraph_format.tab_stops.add_tab_stop(
         Inches(6.56), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
@@ -100,8 +100,8 @@ def format_book(source, dest, edition, items):
             p.style = "Book mark"
             p.paragraph_format.space_before = Pt(24)
     note = first.insert_paragraph_before(
-        "A guide to evaluating student learning for universities, peer reviewers "
-        "and accreditation teams.", "Body Text")
+        "A guide to evaluating student learning and operating an independent review process for "
+        "universities and agency teams. This proposal confers no accreditation.", "Body Text")
     note.paragraph_format.space_before = Pt(12)
     first.insert_paragraph_before("Content licensed under CC BY 4.0", "Book mark")
     contents = first.insert_paragraph_before("Contents", "Book byline")
@@ -117,6 +117,8 @@ def format_book(source, dest, edition, items):
         if group != previous:
             section_name = first.insert_paragraph_before(group.upper(), "Book mark")
             section_name.paragraph_format.space_before = Pt(6)
+            if group == "Agency operations":
+                section_name.paragraph_format.page_break_before = True
             previous = group
         entry = first.insert_paragraph_before(style="Book contents")
         link = element("hyperlink", anchor=anchor)

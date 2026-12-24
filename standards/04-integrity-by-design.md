@@ -4,8 +4,8 @@ type: standard
 title: "Integrity by Design"
 number: 2
 principle: "The evidence reveals the learner's own reasoning."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -18,7 +18,7 @@ The more a final product can be delegated, the more a reviewer needs to see the 
 ## What a program shows
 
 - **2A. Map consequential assessments.** List every task in scope that can determine a grade of record, placement, progression or award. Identify the reasoning each task tests, permitted assistance and how an assessor connects the work to the learner. Demonstrate coverage for every such task.
-- **2B. Verify the scoring.** Show contrasting responses, the scoring guide, original independent ratings on a common sample and resolution of discrepancies. Meet the predeclared agreement rule on a valid scoring round. Give each learner an accessible way to explain, challenge or repeat a disputed demonstration.
+- **2B. Verify the scoring.** Show contrasting responses, the scoring guide, original independent ratings on a common sample and resolution of discrepancies. Meet the agreement and error rules in the measurement plan. Check borderline cases, each response format and critical misses. Give each learner an accessible way to explain, challenge or repeat a disputed demonstration.
 
 ## Evidence to inspect
 

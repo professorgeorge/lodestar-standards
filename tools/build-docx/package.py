@@ -5,13 +5,12 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from build import DRAFT, HERE, ROOT, VERSION
 
-if DRAFT:
-    raise SystemExit("Publish from a release edition only.")
+status = "Adoption proposal" if DRAFT else "Version"
 
 out = ROOT / "downloads"
 out.mkdir(exist_ok=True)
 files = []
-for base in ("Lodestar-Standards", "Lodestar-Brief", "Lodestar-Review-Forms"):
+for base in ("Lodestar-Standards", "Lodestar-Brief", "Lodestar-Review-Forms", "Lodestar-Agency"):
     folder = HERE if base == "Lodestar-Standards" else ROOT / "output"
     for source in (folder / (base + ".docx"), ROOT / "output" / "pdf" / (base + ".pdf")):
         target = out / source.name
@@ -26,17 +25,20 @@ if html.count(link) != 1:
 html = html.replace(link, '<a href="downloads/Lodestar-Standards.docx">Editable handbook (Word)</a>')
 with ZipFile(out / "Lodestar-Review-Kit.zip", "w", ZIP_DEFLATED) as bundle:
     bundle.writestr("Start here.txt", f"""The Lodestar Standards for Digital Learning Quality
-Version {VERSION}
+{status} {VERSION}
 The Lodestar Collaborative, convened by Dr. Babu George
 
 Extract all files together. Open index.html in a browser for the offline guide.
 Use the Downloads section to read or print the documents. The downloads folder
-contains the handbook, leadership brief and review forms in Word and PDF.
+contains the handbook, leadership brief, agency manual and review forms in Word and PDF.
 
-For a meeting, start with Lodestar-Brief.pdf. In the Rivergate case, move both
-sliders to three. Then switch on the automated block and discuss why the
+For a meeting, start with Lodestar-Brief.pdf. In the Rivergate case, set the first
+two sliders to three. Vary the third, then try the automated block. Discuss why the
 finding changes. The fictional case works offline and stores no learner data.
 
+Open board.html to save an evidence register for your planning route.
+The agency manual includes governance, decision and recognition records.
+Agency use requires separate establishment and adoption.
 Adapt Lodestar-Review-Forms.docx in a secure institutional workspace.
 Keep completed forms and learner records private.
 
@@ -45,5 +47,5 @@ accreditation or certification. Content is licensed under CC BY 4.0.
 Credit the Lodestar Collaborative and identify adaptations. See LICENSE.
 """)
     bundle.writestr("index.html", html)
-    for path in [ROOT / "reader.html", ROOT / "tools/rivergate.js", ROOT / "LICENSE", *files]:
+    for path in [ROOT / "reader.html", ROOT / "board.html", ROOT / "tools/rivergate.js", ROOT / "LICENSE", *files]:
         bundle.write(path, path.relative_to(ROOT).as_posix())

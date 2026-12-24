@@ -16,30 +16,37 @@ function checkRate(eligible, observed, met, target, coverage) {
   return {eligible, observed, met, missing, rating};
 }
 
-function rivergate(returns, successes, hold) {
-  if (![returns, successes].every(Number.isInteger) || returns > 6 || successes > returns || successes < 0) {
-    throw new RangeError("Only six follow-ups are outstanding.");
+function rivergate(returns, successes, hold, missedCorrection = 1) {
+  if (![returns, successes, missedCorrection].every(Number.isInteger) ||
+      returns > 6 || successes > returns || successes < 0 ||
+      missedCorrection < 0 || missedCorrection > 6 || typeof hold !== "boolean") {
+    throw new RangeError("Use whole counts within the case bounds and a boolean hold.");
   }
   const retention = checkRate(36, 30 + returns, 24 + successes, 75, 90);
   const transfer = checkRate(40, 34 + returns, 27 + successes, 75, 90);
-  const results = [retention.rating, transfer.rating];
+  // All six absent learners already passed the other components. Each
+  // correction miss outside the original 24 overlaps an existing shortfall.
+  const joint = checkRate(40, 34 + returns, 24 - missedCorrection + successes, 65, 90);
+  const delayed = [retention.rating, transfer.rating];
   let outcome, explanation;
   if (hold) {
     outcome = "Protective hold";
-    explanation = "A credible report of an automated block on progression takes priority. Restore a safe route and arrange independent human review.";
-  } else if (results.includes("Not met")) {
+    explanation = "Restore a safe route and arrange immediate independent review. High performance cannot remove the risk.";
+  } else if (delayed.includes("Not met") || joint.rating === "Not met") {
     outcome = "Improvement required";
-    explanation = "Even if every remaining learner met the rubric, the cohort would fall short. Revisit the instruction and schedule a new check.";
-  } else if (results.includes("Unknown")) {
+    explanation = joint.rating === "Not met"
+      ? "Even if every remaining learner succeeds, fewer than 26 of 40 can meet the whole promise. Revisit the instruction and schedule a fresh check."
+      : "Even with successful returns, a delayed measure would miss its target. Revisit the instruction and schedule a fresh check.";
+  } else if (delayed.includes("Unknown") || joint.rating === "Unknown") {
     outcome = "Insufficient evidence";
-    const need = 3 - successes;
-    explanation = "The results leave the claim open. " + (need === 1 ? "One more successful return would" : need + " more successful returns would") +
-      " bring both lower bounds to 75% and meet the coverage rule.";
+    const need = Math.max(3, 2 + missedCorrection) - successes;
+    explanation = (need === 1 ? "One more successful return" : need + " more successful returns") +
+      " would satisfy all three rate and coverage rules. Verify accessibility and the linked work.";
   } else {
     outcome = "Supported";
-    explanation = "Both rates meet the rule. Peers could support this cohort’s claim after confirming the other criteria, scope and review dates.";
+    explanation = "The delayed and joint requirements hold. Peers must verify the other criteria before supporting this scoped learning claim.";
   }
-  return {retention, transfer, outcome, explanation};
+  return {retention, transfer, joint, outcome, explanation};
 }
 
 if (typeof module !== "undefined") module.exports = {checkRate, rivergate};
@@ -53,9 +60,12 @@ if (typeof document !== "undefined") {
     const k = element("successes").valueAsNumber;
     element("n").textContent = n;
     element("k").textContent = k;
-    const record = rivergate(n, k, element("hold").checked);
-    for (const metric of ["retention", "transfer"]) {
+    const misses = element("misses").valueAsNumber;
+    element("miss").textContent = misses;
+    const record = rivergate(n, k, element("hold").checked, misses);
+    for (const metric of ["retention", "transfer", "joint"]) {
       const {met, observed, eligible, missing} = record[metric];
+      element(metric + "-rating").textContent = record[metric].rating;
       element(metric + "-count").textContent = met + " of " + observed + " (" + pct(met, observed) + ")";
       element(metric + "-coverage").textContent = pct(observed, eligible);
       element(metric + "-bounds").textContent = pct(met, eligible) + " to " + pct(met + missing, eligible);

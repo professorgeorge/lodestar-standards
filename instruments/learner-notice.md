@@ -2,8 +2,8 @@
 id: learner-notice
 type: instrument
 title: "Notice for learners"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -13,7 +13,7 @@ Replace the bracketed text and give learners an accessible copy before the exerc
 
 ## What we are checking
 
-We want to know how well [program] prepares students to [specific decision]. In [task], you may use [tools and functions]. We will also ask you to [critical step] without [specific answer-giving function]. You can keep [supports]. After [interval], you will try the same skill in a different situation.
+We will link your results across tasks to check how well [program] prepares students to [specific decision]. In [task], you may use [tools and functions]. We will also ask you to [critical step] without [specific answer-giving function]. You can keep [supports]. After [interval], you will try the same skill in a different situation.
 
 Your instructor will assess [criteria]. [Explain the normal grading rule, which activities are optional, how to get feedback and how to request another demonstration.] The Lodestar review itself cannot change your grade.
 

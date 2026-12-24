@@ -54,7 +54,7 @@ cases marked as fictional. Follow the institution's private reporting process
 for individual concerns.
 
 After a source edit, [rebuild and check the guide](tools/build-docx/README.md).
-Use [REVIEW.md](REVIEW.md) to see the rationale for the Second Edition.
+Use [REVIEW.md](REVIEW.md) to see the rationale for the Third Edition proposal.
 
 A maintainer reviews every pull request against [GOVERNANCE.md](GOVERNANCE.md). Substantive
 changes sit open for community comment before merge. The aim is not speed for its own sake;

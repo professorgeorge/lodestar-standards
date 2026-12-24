@@ -4,8 +4,8 @@ type: standard
 title: "Quality as a Living Practice"
 number: 7
 principle: "Programs test whether a change improved learning and revisit claims when conditions change."
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -18,7 +18,7 @@ A program can respond thoughtfully to a disappointing result. The record should 
 ## What a program shows
 
 - **7A. Complete an improvement cycle.** Link a finding to an action, responsible person, due date, expected change and observed result. Compare like conditions or explain the break in comparability. Record the decision to keep, modify or reverse the intervention.
-- **7B. Monitor material changes.** Maintain a register of task, tool, staffing, population and delivery changes. Assign a human to check the affected evidence each term and after an incident. Reopen a finding when its basis changes. Issue a dated, privacy-reviewed summary with limits and a next review date.
+- **7B. Monitor material changes.** Maintain a register of task, tool, staffing, population and delivery changes. Assign a human to check the affected evidence each term and after an incident. Suspend affected findings on material change and verify dependencies before resumption. Issue a dated, privacy-reviewed summary with limits and a next review date.
 
 ## Evidence to inspect
 

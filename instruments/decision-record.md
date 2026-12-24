@@ -2,8 +2,8 @@
 id: decision-record
 type: instrument
 title: "Peer decision record"
-status: active
-version: 2.0.0
+status: draft
+version: 3.0.0-draft.1
 last_updated: 2026-12-24
 ---
 
@@ -14,7 +14,7 @@ Record the scope ID, dates, chair, independent peer names, conflict checks, samp
 | Criterion | Peer 1 | Peer 2 | Final | Evidence and reason |
 |---|---|---|---|---|
 | 1A. Independent step | | | | |
-| 1B. Retention and transfer | | | | |
+| 1B. Delayed and joint results | | | | |
 | 2A. Task coverage | | | | |
 | 2B. Scoring | | | | |
 | 3A. Reliance | | | | |
@@ -28,7 +28,7 @@ Record the scope ID, dates, chair, independent peer names, conflict checks, samp
 | 7A. Improvement cycle | | | | |
 | 7B. Change monitoring | | | | |
 
-**Safety and disagreement.** [Hold status, incident response and release authority. Initial matches out of 14, fresh reader, disputed evidence and resolution. Attach stages separately.]
+**Safety and disagreement.** [Hold status, incident response and release authority. Initial matches out of 14, fresh reader, disputed evidence and resolution. Attach stages, measurement plan, joint results and technology log. State materiality.]
 
 **Decision.** [First applicable rule, scope, limitations, preliminary finding date, response deadline, corrections, appeal contact and dates, disposition and chair's signature.]
 

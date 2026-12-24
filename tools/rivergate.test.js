@@ -45,3 +45,41 @@ test("all 28 return patterns, with and without a protective hold", () => {
     }
   }
 });
+
+test("joint performance changes while the separate rates stay fixed", () => {
+  const low = rivergate(3, 3, false, 6);
+  const high = rivergate(3, 3, false, 0);
+  assert.deepEqual(low.retention, high.retention);
+  assert.deepEqual(low.transfer, high.transfer);
+  assert.equal(low.joint.met, 21);
+  assert.equal(high.joint.met, 27);
+  assert.equal(low.outcome, "Improvement required");
+  assert.equal(high.outcome, "Supported");
+  for (const value of [7, -1, 0.5]) assert.throws(() => rivergate(0,0,false,value),RangeError);
+});
+
+test("all 392 Rivergate scenarios match linked learner records", () => {
+  for (let n = 0; n <= 6; n++) for (let k = 0; k <= n; k++) {
+    for (let missed = 0; missed <= 6; missed++) {
+      const cohort = Array.from({length:40}, (_, i) => {
+        // First 24 passed delayed, next six missed, next six initially absent.
+        const delayed = i < 24 || (i >= 30 && i < 30 + k) || (i >= 36 && i < 39);
+        const absent = i >= 30+n && i < 36;
+        const correction = !(i < missed || (i >= 24 && i < 30 - missed));
+        return {delayed, absent, initial:i<36, correction};
+      });
+      const both = cohort.filter(r=>r.delayed && r.initial && r.correction).length;
+      const left = cohort.filter(r=>r.absent).length;
+      assert.equal(cohort.filter(r=>r.correction).length,34);
+      const record = rivergate(n,k,false,missed);
+      assert.equal(record.joint.met,both);
+      assert.equal(record.joint.missing,left);
+      const goals = [cohort.filter(r=>r.initial && r.delayed).length - 27,
+        cohort.filter(r=>r.delayed).length - 30, both - 26];
+      const margin = Math.min(...goals);
+      assert.equal(record.outcome, margin < -left ? "Improvement required" :
+        margin < 0 || left>3 ? "Insufficient evidence" : "Supported");
+      assert.equal(rivergate(n,k,true,missed).outcome,"Protective hold");
+    }
+  }
+});
