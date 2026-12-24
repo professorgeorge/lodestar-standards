@@ -35,10 +35,28 @@ td:first-child{min-width:8em}
 <header><a href="index.html">✦ &nbsp; The Lodestar Standards</a><span>@EDITION@</span><a href="index.html#downloads">Downloads</a><a href="#contents">Contents</a></header>
 <div class="layout">
 <nav id="contents" aria-label="Handbook contents">
+<label for="find">Find a chapter</label>
+<input id="find" type="search" placeholder="Title or topic" style="width:100%;margin-top:.4rem;padding:.6rem;font:inherit">
+<small id="matches" aria-live="polite"></small>
 @LINKS@
 </nav>
 <main>
 @BODY@
 </main>
 </div>
+<script>
+const input=document.querySelector("#find"),links=[...document.querySelectorAll("nav a")];
+const topics=links.map(a=>document.getElementById(a.hash.slice(1)).textContent.toLowerCase());
+input.addEventListener("input",()=>{
+ const term=input.value.trim().toLowerCase();
+ let count=0;
+ links.forEach((a,i)=>{const show=topics[i].includes(term);a.style.display=show?"":"none";if(show)count++});
+ document.querySelectorAll("nav strong").forEach(h=>{
+  let el=h.nextElementSibling;
+  while(el && el.tagName==="A" && el.style.display==="none")el=el.nextElementSibling;
+  h.style.display=el && el.tagName==="A"?"":"none";
+ });
+ document.getElementById("matches").textContent=term?count+" matching chapters":"";
+});
+</script>
 </html>
