@@ -18,8 +18,10 @@ Previous stage descriptions do not establish a finding under version 2.0.0.
   distinguish independent judgment, assisted work and later transfer.
 - Add missing-data rules, independent peer review, protective holds,
   appeals, expiry, renewal and program-wide coverage.
-- Add a learner notice, evidence register, decision record, calibration cases,
-  accreditation crosswalk, pilot plan and a numerical Rivergate example.
+- Add a learner notice, evidence register, decision record and calibration cases.
+  The [accreditation crosswalk](briefs/accreditor-brief.md) and
+  [12-week review cycle](briefs/review-cycle.md) guide implementation.
+  The [Rivergate case](examples/worked-example-rivergate.md) shows how to reach a finding.
 - Replace broad empirical assertions with linked research and bounded claims.
 - Publish the handbook, leadership brief and review forms in Word and PDF.
   Include the offline reader and interactive Rivergate case in the review kit.
