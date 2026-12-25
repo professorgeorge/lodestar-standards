@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lodestar Standards | Third Edition proposal</title>
-<meta name="description" content="Examine graduate judgment, test AI delegation and prepare independent agency reviews. Explore five layers of evidence, a worked case and editable materials.">
+<meta name="description" content="A practical guide for faculty and accreditors assessing what students can do with and without AI. Try a sample review or download the forms for your program.">
 <style>
 :root{--night:#102640;--ink:#152c43;--gold:#ecc789;--teal:#00645e;--muted:#475d69;--line:#cbd4d0;--cream:#faf8f3;--sans:'Segoe UI',system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -26,18 +26,25 @@ nav,.actions,.tag,.link-list,.small,.index span,form,button,footer{font-family:v
 nav{font-size:.94rem}nav a,footer a{color:#ecf1f3;text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}
 nav a:last-child,footer a{color:var(--gold)}
 .hero{background:radial-gradient(ellipse at 77% 46%,#203e56,transparent 51%),var(--night)}
-.hero .wrap{display:grid;grid-template-columns:1.32fr 1fr;align-items:center;padding-block:clamp(3.8rem,7vw,7.5rem);gap:2rem}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;padding-block:clamp(2rem,5vw,5rem);gap:7%}
 .tag{font-weight:650;text-transform:uppercase;font-size:.74rem;letter-spacing:.155em;line-height:1.55;color:var(--teal)}
 .hero .tag,.dark .tag{color:var(--gold)}
 h1,h2{font-weight:400;line-height:1.07;letter-spacing:-.035em;text-wrap:balance}
-h1{margin:.32em 0;font-size:clamp(3.1rem,5.6vw,5rem)}
-h1 em{font-weight:400;color:var(--gold)}
+h1{margin:.32em 0;font-size:clamp(2.7rem,4.65vw,4.2rem)}
+h1 em{display:block;font-size:.89em;font-weight:400;color:var(--gold)}
 .intro{font-size:clamp(1.15rem,1.6vw,1.36rem);color:#d5e1e9;max-width:48ch;line-height:1.5}
 .actions{margin-top:2.1rem;gap:1rem 1.7rem;font-size:.95rem;font-weight:600}
 .actions a{color:white}
 .actions .btn{display:inline-block;background:var(--gold);color:#102640;border-radius:3px;text-decoration:none;padding:.87rem 1.36rem}
 .btn:hover{background:#fbe0b4}
-.plate{width:100%;max-width:455px;justify-self:center;display:block}
+.start{font:1rem/1.5 var(--sans)}
+.start h2{font:1.7rem Georgia,serif;letter-spacing:-.02em;margin:0 0 1rem}
+.start ol{margin:0;padding:0;list-style:none;counter-reset:step}
+.start li{counter-increment:step;border-top:1px solid #ffffff40;padding:1rem 0 1rem 2.6rem;position:relative}
+.start li:last-child{padding-bottom:0}
+.start li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:1rem;color:var(--gold);font-weight:600}
+.start a{color:white;font-weight:600;text-decoration-color:#aec2d1}
+.start p{color:#d5e1e9;margin-top:.25rem}
 section:not(.hero){padding:clamp(3rem,6vw,6rem) 0}
 .split{display:grid;grid-template-columns:4fr 6fr;gap:8%}
 h2{font-size:clamp(2rem,3.5vw,3rem);margin:.35em 0 .46em}
@@ -75,16 +82,16 @@ thead th{padding-top:0;color:var(--gold)}tbody th{font-weight:400;padding-left:0
 .dark .small{margin-top:2rem}
 footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 @media(max-width:860px){
- .hero .wrap{grid-template-columns:1fr .65fr}.split{gap:5%}nav{gap:1.1rem}
+ .hero .wrap{grid-template-columns:1fr 1fr}.split{gap:5%}nav{gap:1.1rem}
  .steps{gap:3%}form{grid-template-columns:1fr 1.2fr;gap:4%}
 }
 @media(max-width:730px){
  .wrap{padding-inline:6%}header .wrap{gap:.85rem}nav{width:100%;font-size:.84rem;gap:.55rem 1rem}
  .hero .wrap,.split,form,.steps{grid-template-columns:1fr;gap:1.8rem}.hero .wrap{padding-bottom:2.25rem}
- .plate{max-width:300px}h1{font-size:clamp(2.8rem,10vw,4.2rem)}.index a{font-size:1.05rem;gap:.8rem}
- table{font-size:.84rem}.actions{gap:1.3rem}.steps{margin:1.7rem 0}
+ h1{font-size:clamp(2.2rem,9.3vw,3.3rem)}.intro{font-size:1.08rem}.index a{font-size:1.05rem;gap:.8rem}
+ table{font-size:.84rem}.actions{margin-top:1.3rem;gap:1rem}.steps{margin:1.7rem 0}
 }
-@media print{header,.plate,.actions,form,footer{display:none}*{color:#111!important;background:white!important}section{padding:1rem 0!important}h1{font-size:28pt}h2{font-size:20pt}.hero .wrap,.split,.steps{display:block;padding-block:0}a{break-inside:avoid}}
+@media print{header,.actions,form,footer{display:none}*{color:#111!important;background:white!important}section{padding:1rem 0!important}h1{font-size:28pt}h2{font-size:20pt}.hero .wrap,.split,.steps{display:block;padding-block:0}a{break-inside:avoid}}
 #rivergate table{table-layout:fixed}
 #rivergate td{overflow-wrap:anywhere}
 #rivergate th,#rivergate td{padding:.7rem .16rem}
@@ -106,36 +113,28 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 </svg>
 <header><div class="wrap">
 <a class="brand" href="#main"><svg aria-hidden="true"><use href="#star"/></svg>Lodestar Standards</a>
-<nav aria-label="Main"><a href="#review">Overview</a><a href="#agency">Agency</a><a href="#standards">Standards</a><a href="#rivergate">Try a case</a><a href="#downloads">Downloads</a><a href="reader.html">Full guide ↗</a></nav>
+<nav aria-label="Main"><a href="#standards">Standards</a><a href="#agency">For agencies</a><a href="#downloads">Downloads</a><a href="reader.html">Full guide ↗</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
 <div>
-<p class="tag">Third Edition proposal &nbsp; / &nbsp; 3.0.0-draft.1</p>
-<h1>What did the student <em>learn?</em></h1>
-<p class="intro">A student submits a flawless report with help from AI. Could they spot a mistake in the next one? The Lodestar Standards give faculty and accreditors a way to find out.</p>
-<div class="actions"><a class="btn" href="reader.html#executive-brief">Read the leadership brief</a><a href="#downloads">Get the review kit ↓</a></div>
+<p class="tag">Third Edition proposal</p>
+<h1>Assessing student learning <em>with and without AI</em></h1>
+<p class="intro">Lodestar gives faculty and accreditors a guide and forms to assess what students can do on their own, how they check AI advice and what they remember weeks later.</p>
+<div class="actions"><a class="btn" href="#rivergate">Try a sample review</a><a href="downloads/Lodestar-Review-Forms.docx" download>Download the forms (Word)</a></div>
 </div>
-<svg class="plate" viewBox="0 0 460 460" aria-hidden="true" fill="none">
-<g stroke="#9ebac4" stroke-opacity=".42">
-<circle cx="230" cy="230" r="199"/><circle cx="230" cy="230" r="188" stroke-dasharray="1 8.84" stroke-width="7"/>
-<circle cx="230" cy="230" r="164"/><circle cx="230" cy="230" r="90"/>
-<path d="M230 12V448M12 230H448M91 91L369 369M91 369L369 91" stroke-dasharray="3 5"/>
-<path d="M67 344Q125 42 393 116M73 109Q123 392 393 344M32 230Q230 28 428 230M32 230Q230 432 428 230"/>
-</g>
-<g transform="rotate(19 230 230)" stroke="#eec886" stroke-width="1.2">
-<path d="M230 49L249 207L341 230L249 249L230 407L211 249L119 230L211 207Z" fill="#17314a"/>
-<path d="M230 49L230 230L211 207ZM341 230L230 230L249 207ZM230 407L230 230L249 249ZM119 230L230 230L211 249Z" fill="#eec886"/>
-</g>
-<circle cx="230" cy="230" r="8" fill="#112b42" stroke="#ecc789"/><circle cx="230" cy="230" r="3" fill="#ecc789"/>
-<g fill="#efd299"><circle cx="69" cy="200" r="3"/><circle cx="326" cy="96" r="3"/><circle cx="355" cy="336" r="3"/><circle cx="198" cy="318" r="2"/><circle cx="262" cy="147" r="2"/></g>
-<g style="color:#ecc789"><use href="#star" x="281" y="29" width="32" height="32"/><use href="#star" x="118" y="271" width="19" height="19"/><use href="#star" x="342" y="172" width="15" height="15"/></g>
-<g fill="#c1d5d9" font-size="14" font-family="Georgia" text-anchor="middle"><text x="230" y="19">N</text><text x="230" y="451">S</text><text x="12" y="235">W</text><text x="448" y="235">E</text></g>
-</svg>
+<div class="start">
+<h2>How to use Lodestar</h2>
+<ol>
+<li><a href="reader.html#self-assessment">Choose one skill</a><p>Pick something your graduates should be able to do. Agree on what counts as a pass.</p></li>
+<li><a href="#test">Give students three tasks</a><p>Ask them to work independently, check an AI answer and solve a similar problem a few weeks later.</p></li>
+<li><a href="reader.html#decision-record">Record the findings</a><p>Have two reviewers examine the work separately. Compare their conclusions and decide what to improve.</p></li>
+</ol>
+</div>
 </div></section>
 <section id="review"><div class="wrap split">
-<div><p class="tag">How Lodestar works</p><h2>What would convince a reviewer?</h2>
-<p>Start with a skill your program says graduates have. Choose work that shows that skill, agree on what counts as a pass and ask two reviewers to score it independently. If they disagree, look at the work together.</p>
+<div><p class="tag">How Lodestar works</p><h2>What the standards cover</h2>
+<p>Use these five sections to look up a specific part of the review. If you’re setting up an accreditation agency, start with the <a href="#agency">agency manual and board worksheet</a>.</p>
 <p class="small"><a href="reader.html#system-map">Read the overview</a> &nbsp; / &nbsp; <a href="reader.html#review-cycle">Plan a university review</a></p></div>
 <div class="index">
 <a href="reader.html#first-principles"><span>01</span><b>Educational principles<small>Decide what students need to do for themselves.</small></b></a>
@@ -226,6 +225,7 @@ footer{font-size:.91rem;padding:2.4rem 0}footer p{max-width:63ch}
 <section id="use"><div class="wrap split">
 <div><p class="tag">University forms</p><h2>Preparing for a program review</h2><p>Before collecting work, agree on the skill you’ll assess, which students to include and how you’ll judge the results. Keep student records in your institution’s secure system.</p></div>
 <div class="link-list">
+<a href="reader.html#executive-brief">Read the leadership brief</a>
 <a href="reader.html#self-assessment">Program self-assessment</a>
 <a href="reader.html#measurement-plan">Measurement plan and joint record</a>
 <a href="reader.html#evidence-register">Evidence register</a>
