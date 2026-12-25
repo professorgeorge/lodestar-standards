@@ -17,8 +17,8 @@ The more a final product can be delegated, the more a reviewer needs to see the 
 
 ## What a program shows
 
-- **2A. Map consequential assessments.** List every task in scope that can determine a grade of record, placement, progression or award. Identify the reasoning each task tests, permitted assistance and how an assessor connects the work to the learner. Demonstrate coverage for every such task.
-- **2B. Verify the scoring.** Show contrasting responses, the scoring guide, original independent ratings on a common sample and resolution of discrepancies. Meet the agreement and error rules in the measurement plan. Check borderline cases, each response format and critical misses. Give each learner an accessible way to explain, challenge or repeat a disputed demonstration.
+- **2A. Map consequential assessments.** List every task in the review that can affect a recorded grade, placement, progression or award. For each one, show what reasoning it tests, what help is allowed and how the assessor knows whose reasoning it was.
+- **2B. Verify the scoring.** Show the scoring guide and examples on both sides of the pass mark. Have assessors score the same work independently. Keep their original ratings and explain how they resolved differences. Check borderline work, each response format and critical errors against the agreed rules. Give students an accessible way to explain, challenge or repeat a disputed task.
 
 ## Evidence to inspect
 

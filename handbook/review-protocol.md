@@ -11,7 +11,7 @@ last_updated: 2026-12-24
 
 ## Rate the evidence first
 
-Each peer records **Met**, **Not met** or **Unknown** for every criterion from 1A to 7B. Cite the record, reason and strongest contrary evidence. Met requires all elements. Not met requires verified evidence of a shortfall. Use Unknown when the record cannot decide. No criterion may be skipped. Use the evidence matrix and M9 for 1B. Use the common-path and simulation alternatives where appropriate.
+Each reviewer works independently. For all 14 criteria, cite the record, explain the rating and include the strongest evidence against it. Choose **Met** only if every requirement holds. Choose **Not met** when you can verify a shortfall. Choose **Unknown** when the records cannot settle the question. Use the evidence matrix, including M9 for 1B. The handbook explains how to review a common course sequence or a simulation.
 
 Before relying on learner scores, have two assessors score the same sample independently. Report exact agreement on the agreed categories as matches over double-scored cases, with critical disagreements separately. If below the local floor, recalibrate, rescore affected work and check agreement on fresh cases. Retain the original result. With no valid recheck, mark 2B and dependent results Unknown.
 
@@ -22,7 +22,7 @@ Before relying on learner scores, have two assessors score the same sample indep
 | Credible serious risk to a learner, unresolved or still under investigation | **Protective hold.** Pause use of the claim and the affected process. Notify the responsible officer immediately. Provide a safe alternative. |
 | At least one verified Not met | **Improvement required.** Name the shortfall, the missing evidence, a remedy and a retest date. Withhold the claim. |
 | Any Unknown or material unresolved dispute | **Insufficient evidence.** Request specific evidence and set a return date. Withhold the claim. |
-| All 14 criteria Met, with no hold or material dispute | **Supported.** State only the scoped claim, conditions, limitations and expiry. |
+| All 14 criteria Met, with no hold or material dispute | **Supported.** Say what students demonstrated, under what conditions, which students the finding covers and when it expires. |
 
 A credible report of automated discipline, denial of an accommodation, unauthorized exposure of records or unsafe delegation can trigger a hold. Safeguards take priority over ordinary review timelines. The chair verifies containment, learner remedies and an independent retest before lifting a hold. Then apply the rules again.
 

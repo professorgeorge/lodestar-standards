@@ -17,8 +17,8 @@ A correct answer today may reflect a good prompt, a familiar example or genuine 
 
 ## What a program shows
 
-- **1A. Define and test the independent step.** Faculty map the outcome to a decision the learner must make. They specify permitted functions, the rubric, critical errors, the cohort target and minimum participation before assessment. Direct performance meets both the learning target and the evidence rules in the review protocol.
-- **1B. Test retention and transfer.** Faculty set and justify an interval, change a material feature of the task and score the same underlying capability again. Show linked results, a check on comparable difficulty, coverage and the effect of missing observations. Both meet their targets. Require joint attainment at the declared M9 rate. A shared task supports a claim of delayed transfer only.
+- **1A. Define and test the independent step.** Name the decision students must make for themselves. Before assessment, specify which tools they may use, what counts as a pass, which errors are critical and how many students must participate and succeed. Check the work against those targets and the review protocol.
+- **1B. Test retention and transfer.** Explain how long you waited and why. Give students a different problem of comparable difficulty that calls for the same skill. Link each student’s results and show how absences affect the conclusion. Require both targets and the M9 target. One shared exercise supports only a conclusion about transfer after a delay.
 
 ## Evidence to inspect
 

@@ -17,8 +17,8 @@ A student who rejects every suggestion can look discerning on a test filled with
 
 ## What a program shows
 
-- **3A. Assess reliance.** Give every learner comparable opportunities to accept useful help and decline inappropriate help. Score choices and reasons against an expert key. Set a target for each type so that success on one cannot conceal failure on the other.
-- **3B. Assess correction.** Introduce a plausible consequential error in a controlled exercise. The learner identifies it, checks an independent source, and corrects or escalates it before acting. Record critical misses separately. Meet performance and critical-error rules. For tools that can act, require a scored demonstration under the agent protocol.
+- **3A. Assess reliance.** Give each student a fair chance to use helpful advice and reject bad advice. Score both the choice and the reason against an expert answer key. Set a separate target for each so one strong result cannot hide the other.
+- **3B. Assess correction.** Plant a plausible mistake that matters. Ask the student to spot it, check an independent source and correct it or ask a qualified person for help before acting. Record critical errors separately. Apply the agreed targets and critical-error rules. If a tool can act, score the student’s demonstration under the agent protocol.
 
 ## Evidence to inspect
 

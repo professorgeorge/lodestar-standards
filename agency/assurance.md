@@ -9,7 +9,7 @@ last_updated: 2026-12-24
 
 # Who evaluates the agency?
 
-The external assurance panel selects files independently from the complete register, including denied, deferred, withdrawn, contested and inactive cases. Review every serious incident and adverse reversal. Add a risk-sized random sample of favorable decisions. Use authorized, minimized records. Keep targeted cases separate when estimating frequencies.
+Give the external panel the full case list, including denials, deferrals, withdrawals, disputes and inactive cases. Let the panel choose the files. Review every serious incident and every reversal of an adverse decision. Draw a separate random sample of favorable decisions, sized for the risk. Share only authorized records the panel needs. Keep targeted reviews separate when estimating error rates.
 
 ## Test the reviewers annually
 

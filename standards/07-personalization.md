@@ -17,8 +17,8 @@ A recommendation to repeat an exercise may help one learner and keep another fro
 
 ## What a program shows
 
-- **5A. Explain the route.** Document what triggers a change in practice, pace or opportunity. Trace contrasting paths to the same outcome and scoring standard. Demonstrate an accessible alternative with equivalent cost, timing and instructional support. Test the process for requesting a change.
-- **5B. Examine unequal effects.** Compare opportunity, participation and performance across paths and relevant groups. Apply a predeclared rule for investigating a gap. Record the inquiry, corrective action and recheck. Where counts risk disclosure, use a protected qualitative review and bound the conclusion.
+- **5A. Explain the route.** Show why students move to different tasks or progress at different speeds. Follow two students on different paths to the same goal. Check that they face the same academic standard and can choose an accessible alternative with equivalent cost, timing and support. Try requesting a change.
+- **5B. Examine unequal effects.** Compare who had access, who took part and how they did across groups and learning paths. Agree in advance which gaps need investigation. Record what you found, what changed and what happened afterward. If small numbers could identify students, review individual accounts privately and explain what remains uncertain.
 
 ## Evidence to inspect
 

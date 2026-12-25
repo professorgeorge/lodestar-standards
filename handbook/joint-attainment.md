@@ -11,13 +11,13 @@ last_updated: 2026-12-24
 
 ## Link the evidence before counting
 
-Use the full eligible roster for the scoped promise, including learners who never reached a later checkpoint. Specify required learner-level components before viewing results. Include independent judgment, delayed performance, both reliance decisions, safe correction and any essential live-control skill. Where retention and transfer are assessed separately require both. Keep institutional safeguards outside this score.
+Start with everyone who was eligible, including students who missed a later task. Before scoring, list the steps each student must pass. Include independent work, the later exercise, both decisions about AI advice, safe correction and any required control of a live system. If you test retention and transfer separately, require both. Assess institutional safeguards separately.
 
 | State | Rule for each coded learner |
 |---|---|
-| Confirmed | Every required part has a valid passing observation under the agreed attempt rule. |
-| Definite shortfall | At least one required part has a valid failure, even if another is missing. |
-| Unresolved | Neither rule applies. A required part is missing, disputed or unusable. |
+| Confirmed | The student passed every required step on the attempt that counts. |
+| Definite shortfall | The student failed at least one required step. A missing result on another step cannot change that. |
+| Unresolved | The student has no confirmed failure, but at least one result is missing, disputed or unusable. |
 
 Reject duplicate IDs, impossible links and changed attempts. Reconcile to the signed roster. Discard invalid scores. If linkage cannot be trusted, mark the inference Unknown. A critical miss still triggers its own rule.
 

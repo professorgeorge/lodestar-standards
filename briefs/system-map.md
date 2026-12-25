@@ -9,20 +9,20 @@ last_updated: 2026-12-24
 
 # Five layers of assurance
 
-**Third Edition proposal.** A university can run a learning review now. An organizing team can rehearse an agency review with fictional records. Formal accreditation requires a separately established body, lawful scope, adopted rules and independent decisions. Neither activity here grants status.
+A university can use this proposal to find out whether students learned a particular skill. A board exploring accreditation can use the same case to rehearse a review. Neither exercise awards accreditation.
 
 | Layer | Decision and required output |
 |---|---|
-| 1. Educational principles | Faculty, learners and practitioners name the judgment that remains a human responsibility. Sign the promise, permitted supports, limits and a counterexample that would disprove it. |
-| 2. Measurable standards | Two peers test 14 criteria against the evidence matrix. Report each outcome and route. For an agency action, test ten additional domains across the requested scope. |
-| 3. Assessment science | A measurement lead defends the tasks, cut points, error tolerances and sample. Link results for nine measures. Retain original scores and contradictory evidence. |
-| 4. Technology protocols | A system owner and independent witness test the tools in use, including indirect assistance and delegated actions. Record dependencies, failure tests and conditions for reopening. |
-| 5. Independent assurance | A separate panel decides agency cases. An external team repeats decisions, examines harm and publishes the quality of the review process itself. |
+| 1. Educational principles | Faculty, students and practitioners agree on what a graduate should be able to do. Write down which tools students may use and what would count as evidence that they need more practice. Sign the plan. |
+| 2. Measurable standards | Two reviewers examine student work against 14 criteria. Report results for each skill and each way the program is offered. An accreditation decision also requires review of ten broader areas. |
+| 3. Assessment science | The assessment lead explains why the tasks test the skill, how the team chose the passing score and how much error it can tolerate. Keep the original scores and link each student’s results across tasks. |
+| 4. Technology protocols | The person responsible for the tool and an independent observer test what it can do. Record what went wrong, who might be affected and when reviewers must revisit a decision. |
+| 5. Independent assurance | An independent commission decides accreditation cases. An outside team reviews a sample again and publishes where decisions differed, who was affected and what the agency did about it. |
 
 ## Two routes through this book
 
-**University.** Begin with the leadership brief and 12-week cycle. Use the review forms, evidence matrix and Rivergate case. A result concerns the named cohort. A university cannot convert that result into accreditation.
+**For faculty.** Start with the leadership brief and the 12-week schedule. Try scoring the fictional Rivergate case with a colleague before you use the forms with your own students.
 
-**Organizing board.** Read Agency operations and Agency records together. Choose a scope, verify the legal route, adopt enforceable policies and demonstrate their use. The recognition map identifies questions for U.S. counsel. No applicant, board member, filing or approval is presumed.
+**For a founding board.** Start with the agency manual. Decide which institutions or programs you could review, check your authority with counsel and rehearse a difficult case before accepting applications.
 
-**Reading rule.** Requirements apply within the selected route. Examples, workloads and local thresholds illustrate use. Retain the edition associated with each decision.
+**Which rules apply?** Follow the requirements for the type of review you chose. The sample targets and staffing estimates are examples. Record which edition you used.

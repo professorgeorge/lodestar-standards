@@ -9,7 +9,7 @@ last_updated: 2026-12-24
 
 # The agency mandate and its limits
 
-**Operating model for adoption.** Assure the public that an institution or program fulfills its educational promises, protects learners and can sustain quality as technology changes. The proposed agency would publish decisions, limits and its own performance. The Lodestar Collaborative maintains open standards. It has no automatic right to appoint decision makers or grant status.
+**A model for a founding board.** An agency should be able to show families what students learn, how it protects them and whether a program can keep teaching if a key service fails. Publish the reasons for decisions and the results of independent checks. Maintaining these standards gives the Lodestar Collaborative no automatic right to appoint reviewers or award accreditation.
 
 ## Choose one initial scope
 

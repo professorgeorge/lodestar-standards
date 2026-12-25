@@ -17,8 +17,8 @@ A program can respond thoughtfully to a disappointing result. The record should 
 
 ## What a program shows
 
-- **7A. Complete an improvement cycle.** Link a finding to an action, responsible person, due date, expected change and observed result. Compare like conditions or explain the break in comparability. Record the decision to keep, modify or reverse the intervention.
-- **7B. Monitor material changes.** Maintain a register of task, tool, staffing, population and delivery changes. Assign a human to check the affected evidence each term and after an incident. Suspend affected findings on material change and verify dependencies before resumption. Issue a dated, privacy-reviewed summary with limits and a next review date.
+- **7A. Complete an improvement cycle.** Start with a finding. Say who will act, by when and what you expect to change. Compare the results before and after, explaining any differences in conditions. Record why you kept, revised or reversed the change.
+- **7B. Monitor material changes.** Keep a record of changes in tasks, tools, staff, students and delivery. Name someone to check the evidence each term and after incidents. Suspend findings affected by a material change until reviewers verify the evidence again. Check privacy before publishing a dated summary with the limits and next review date.
 
 ## Evidence to inspect
 

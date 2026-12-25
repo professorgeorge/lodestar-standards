@@ -9,9 +9,9 @@ last_updated: 2026-12-24
 
 # The Lodestar Test
 
-> What can graduates independently judge, responsibly delegate, verify and safely stop as the intelligence available to them changes?
+> Which decisions can graduates make for themselves? When they ask AI to do part of the work, how do they check the result and stop a mistake before it causes harm?
 
-Write down the judgment before deciding which functions to withhold. Keep screen readers, communication aids, reference materials, safety systems and other supports needed for fair, authentic performance. When a support and the tested function overlap, design an equivalent task with the learner and the accessibility team.
+Decide what you want to see the student do before turning off any tool. Keep screen readers, communication aids, reference materials and safety systems available. If an accommodation also supplies the answer, work with the student and accessibility staff to find another way to assess the same skill.
 
 ## Three observations for one claim
 

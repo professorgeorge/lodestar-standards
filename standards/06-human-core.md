@@ -17,8 +17,8 @@ A name in a directory says little about whether a working student can reach an i
 
 ## What a program shows
 
-- **4A. Provide meaningful contact.** Tell learners who provides academic help, how to reach that person and when to expect a reply. Test the route across delivery modes. Show that the response meets the announced service standard and helps the learner make a decision or revision.
-- **4B. Seek voices that records miss.** Gather confidential feedback on belonging, mentorship and barriers, including a way for less engaged learners to contribute. Compare it with service records, investigate disparities and document a response to learners. Record the limits of participation.
+- **4A. Provide meaningful contact.** Tell students whom to ask for help, how to reach them and when to expect an answer. Try the process in each setting where students study. Check whether the reply came in time and helped the student decide what to do next.
+- **4B. Seek voices that records miss.** Ask students privately about belonging, mentoring and barriers. Make it possible for students who rarely attend to respond. Compare their accounts with service records, investigate differences and tell students what changed. Explain whose views may be missing.
 
 ## Evidence to inspect
 

@@ -31,20 +31,20 @@ function rivergate(returns, successes, hold, missedCorrection = 1) {
   let outcome, explanation;
   if (hold) {
     outcome = "Protective hold";
-    explanation = "Restore a safe route and arrange immediate independent review. High performance cannot remove the risk.";
+    explanation = "Give the student a way to continue while an independent reviewer investigates the block. Put the decision on hold, whatever the class scores show.";
   } else if (delayed.includes("Not met") || joint.rating === "Not met") {
     outcome = "Improvement required";
     explanation = joint.rating === "Not met"
-      ? "Even if every remaining learner succeeds, fewer than 26 of 40 can meet the whole promise. Revisit the instruction and schedule a fresh check."
-      : "Even with successful returns, a delayed measure would miss its target. Revisit the instruction and schedule a fresh check.";
+      ? "Even if everyone still absent passes, fewer than 26 students will have passed every step. Find out where students struggled, teach that step again and reassess."
+      : "Even if everyone still absent passes, Rivergate will miss a follow-up target. Review the difficult steps with students and try a new exercise.";
   } else if (delayed.includes("Unknown") || joint.rating === "Unknown") {
     outcome = "Insufficient evidence";
     const need = Math.max(3, 2 + missedCorrection) - successes;
-    explanation = (need === 1 ? "One more successful return" : need + " more successful returns") +
-      " would satisfy all three rate and coverage rules. Verify accessibility and the linked work.";
+    explanation = (need === 1 ? "One more student needs" : need + " more students need") +
+      " to return and pass for Rivergate to meet all three targets. Check why students missed the exercise and offer a time they can attend.";
   } else {
     outcome = "Supported";
-    explanation = "The delayed and joint requirements hold. Peers must verify the other criteria before supporting this scoped learning claim.";
+    explanation = "Enough students came back and passed to meet all three targets. Reviewers still need to check the other criteria. This result applies only to this group and these tasks.";
   }
   return {retention, transfer, joint, outcome, explanation};
 }

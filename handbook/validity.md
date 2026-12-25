@@ -11,7 +11,7 @@ last_updated: 2026-12-24
 
 ## Before the first response
 
-A disciplinary expert, practitioner, measurement lead and learner partner agree on the intended use. Name the credential level, population, legitimate supports and decisions the score may inform. State what the score cannot show. Protect learners who decline research.
+Ask a subject specialist, a practitioner, an assessment lead and a student to review the task together. Who will take it? What would a passing score tell you, and what would it leave open? Agree on the qualification level, permitted supports and decisions that can depend on the result. Protect students who decline research.
 
 1. **Map the domain.** List decisions and consequences. Draw routine and unfamiliar tasks from each essential area. Ask two external specialists to identify omissions and shortcuts. Resolve and document objections before use.
 2. **Check how people respond.** Try each route with representative learners under accessible conditions. Ask what evidence changed their action. Eliminate avoidable language, speed, device or interview demands. Record remaining limits.

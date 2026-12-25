@@ -11,11 +11,11 @@ last_updated: 2026-12-24
 
 ## Five commitments
 
-1. **Start with the learner.** Write the promise in terms a student, an employer and a faculty member can test. Specify what the graduate must decide, the conditions of work and the consequences of error.
-2. **Make the evidence contestable.** Decide what would change your mind before seeing results. Keep weak work, conflicting evidence and missing observations in the record.
+1. **Start with the learner.** Describe a decision graduates will face, what they’ll have to work with and what could go wrong. Check that students, employers and faculty understand the description the same way.
+2. **Say what would change your mind.** Before you see the scores, agree on what would count against your conclusion. Keep examples of weak work and conflicting results. Record who missed the assessment.
 3. **Keep responsibility with people.** A named person must understand the evidence, have authority to disagree with a system and explain the decision. Learners can seek a fresh human review.
 4. **Protect access.** Preserve assistive technology and accommodations. Give learners a way to demonstrate the same capability without buying a tool or surrendering personal information to a vendor.
-5. **Revisit the promise.** A new model can automate the step that once revealed a student's thinking. Check the task again when the tool, task, population or delivery changes. Show what you learned and what you changed.
+5. **Check again when conditions change.** If a writing tool starts selecting sources, a bibliography alone can no longer show how a student chose them. Recheck the task when the software, student group or way of teaching changes. Record what you learned and what you changed.
 
 ## What counts as evidence?
 
